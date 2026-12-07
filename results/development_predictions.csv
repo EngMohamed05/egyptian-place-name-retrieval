@@ -1,0 +1,2001 @@
+query,gold_id,type,fold,method,rank,predicted_id,candidate_hit
+markaz maghagha,353181,Latin,0,Exact,0,,True
+markaz maghagha,353181,Latin,0,Raw fuzzy,1,353181.0,True
+markaz maghagha,353181,Latin,0,Fuzzy,1,353181.0,True
+markaz maghagha,353181,Latin,0,TFIDF,1,353181.0,True
+markaz maghagha,353181,Latin,0,E5,1,353181.0,True
+markaz maghagha,353181,Latin,0,Fixed hybrid,1,353181.0,True
+markaz maghagha,353181,Latin,0,Fixed four features,1,353181.0,True
+markaz maghagha,353181,Latin,0,Improved fuzzy,1,353181.0,True
+markaz maghagha,353181,Latin,0,Simple hybrid,1,353181.0,True
+markaz maghagha,353181,Latin,0,Improved hybrid,1,353181.0,True
+el eslah,361057,Latin,0,Exact,0,,True
+el eslah,361057,Latin,0,Raw fuzzy,1,361057.0,True
+el eslah,361057,Latin,0,Fuzzy,1,361057.0,True
+el eslah,361057,Latin,0,TFIDF,4,354311.0,True
+el eslah,361057,Latin,0,E5,1,361057.0,True
+el eslah,361057,Latin,0,Fixed hybrid,1,361057.0,True
+el eslah,361057,Latin,0,Fixed four features,1,361057.0,True
+el eslah,361057,Latin,0,Improved fuzzy,1,361057.0,True
+el eslah,361057,Latin,0,Simple hybrid,1,361057.0,True
+el eslah,361057,Latin,0,Improved hybrid,1,361057.0,True
+عزبه حنا حبيب,357323,Arabic,0,Exact,0,,True
+عزبه حنا حبيب,357323,Arabic,0,Raw fuzzy,1,357323.0,True
+عزبه حنا حبيب,357323,Arabic,0,Fuzzy,1,357323.0,True
+عزبه حنا حبيب,357323,Arabic,0,TFIDF,1,357323.0,True
+عزبه حنا حبيب,357323,Arabic,0,E5,1,357323.0,True
+عزبه حنا حبيب,357323,Arabic,0,Fixed hybrid,1,357323.0,True
+عزبه حنا حبيب,357323,Arabic,0,Fixed four features,1,357323.0,True
+عزبه حنا حبيب,357323,Arabic,0,Improved fuzzy,1,357323.0,True
+عزبه حنا حبيب,357323,Arabic,0,Simple hybrid,1,357323.0,True
+عزبه حنا حبيب,357323,Arabic,0,Improved hybrid,1,357323.0,True
+3ezbet el sa3idiya el 2ebliya,419927,Arabizi,0,Exact,0,,True
+3ezbet el sa3idiya el 2ebliya,419927,Arabizi,0,Raw fuzzy,2,360800.0,True
+3ezbet el sa3idiya el 2ebliya,419927,Arabizi,0,Fuzzy,13,357409.0,True
+3ezbet el sa3idiya el 2ebliya,419927,Arabizi,0,TFIDF,119,361201.0,True
+3ezbet el sa3idiya el 2ebliya,419927,Arabizi,0,E5,2593,10194133.0,True
+3ezbet el sa3idiya el 2ebliya,419927,Arabizi,0,Fixed hybrid,22,361201.0,True
+3ezbet el sa3idiya el 2ebliya,419927,Arabizi,0,Fixed four features,14,357409.0,True
+3ezbet el sa3idiya el 2ebliya,419927,Arabizi,0,Improved fuzzy,8,357409.0,True
+3ezbet el sa3idiya el 2ebliya,419927,Arabizi,0,Simple hybrid,24,357409.0,True
+3ezbet el sa3idiya el 2ebliya,419927,Arabizi,0,Improved hybrid,8,357409.0,True
+kafr el abeed,354755,Latin,0,Exact,0,,True
+kafr el abeed,354755,Latin,0,Raw fuzzy,2,354661.0,True
+kafr el abeed,354755,Latin,0,Fuzzy,1,354755.0,True
+kafr el abeed,354755,Latin,0,TFIDF,1,354755.0,True
+kafr el abeed,354755,Latin,0,E5,1,354755.0,True
+kafr el abeed,354755,Latin,0,Fixed hybrid,1,354755.0,True
+kafr el abeed,354755,Latin,0,Fixed four features,1,354755.0,True
+kafr el abeed,354755,Latin,0,Improved fuzzy,1,354755.0,True
+kafr el abeed,354755,Latin,0,Simple hybrid,1,354755.0,True
+kafr el abeed,354755,Latin,0,Improved hybrid,1,354755.0,True
+زاويه مبارك,346082,Arabic,0,Exact,0,,True
+زاويه مبارك,346082,Arabic,0,Raw fuzzy,1,346082.0,True
+زاويه مبارك,346082,Arabic,0,Fuzzy,1,346082.0,True
+زاويه مبارك,346082,Arabic,0,TFIDF,1,346082.0,True
+زاويه مبارك,346082,Arabic,0,E5,1,346082.0,True
+زاويه مبارك,346082,Arabic,0,Fixed hybrid,1,346082.0,True
+زاويه مبارك,346082,Arabic,0,Fixed four features,1,346082.0,True
+زاويه مبارك,346082,Arabic,0,Improved fuzzy,1,346082.0,True
+زاويه مبارك,346082,Arabic,0,Simple hybrid,1,346082.0,True
+زاويه مبارك,346082,Arabic,0,Improved hybrid,1,346082.0,True
+masaken ابو الفتوح,7928359,Mixed,0,Exact,0,,True
+masaken ابو الفتوح,7928359,Mixed,0,Raw fuzzy,3,13414603.0,True
+masaken ابو الفتوح,7928359,Mixed,0,Fuzzy,3,13414603.0,True
+masaken ابو الفتوح,7928359,Mixed,0,TFIDF,3,13414603.0,True
+masaken ابو الفتوح,7928359,Mixed,0,E5,3,13414603.0,True
+masaken ابو الفتوح,7928359,Mixed,0,Fixed hybrid,3,13414603.0,True
+masaken ابو الفتوح,7928359,Mixed,0,Fixed four features,2,13414603.0,True
+masaken ابو الفتوح,7928359,Mixed,0,Improved fuzzy,1,7928359.0,True
+masaken ابو الفتوح,7928359,Mixed,0,Simple hybrid,3,13414603.0,True
+masaken ابو الفتوح,7928359,Mixed,0,Improved hybrid,1,7928359.0,True
+شبراريسس,349045,Arabic,0,Exact,0,,True
+شبراريسس,349045,Arabic,0,Raw fuzzy,1,349045.0,True
+شبراريسس,349045,Arabic,0,Fuzzy,1,349045.0,True
+شبراريسس,349045,Arabic,0,TFIDF,1,349045.0,True
+شبراريسس,349045,Arabic,0,E5,1,349045.0,True
+شبراريسس,349045,Arabic,0,Fixed hybrid,1,349045.0,True
+شبراريسس,349045,Arabic,0,Fixed four features,1,349045.0,True
+شبراريسس,349045,Arabic,0,Improved fuzzy,1,349045.0,True
+شبراريسس,349045,Arabic,0,Simple hybrid,1,349045.0,True
+شبراريسس,349045,Arabic,0,Improved hybrid,1,349045.0,True
+es7a2a,355491,Arabizi,0,Exact,0,,True
+es7a2a,355491,Arabizi,0,Raw fuzzy,14,12750578.0,True
+es7a2a,355491,Arabizi,0,Fuzzy,76,355438.0,True
+es7a2a,355491,Arabizi,0,TFIDF,3071,359073.0,True
+es7a2a,355491,Arabizi,0,E5,605,8361002.0,True
+es7a2a,355491,Arabizi,0,Fixed hybrid,45,355449.0,True
+es7a2a,355491,Arabizi,0,Fixed four features,34,355449.0,True
+es7a2a,355491,Arabizi,0,Improved fuzzy,20,349322.0,True
+es7a2a,355491,Arabizi,0,Simple hybrid,32,355449.0,True
+es7a2a,355491,Arabizi,0,Improved hybrid,18,349422.0,True
+qaryet 14 el azima,421641,Latin,0,Exact,0,,True
+qaryet 14 el azima,421641,Latin,0,Raw fuzzy,466,421642.0,True
+qaryet 14 el azima,421641,Latin,0,Fuzzy,96,421642.0,True
+qaryet 14 el azima,421641,Latin,0,TFIDF,13,12144842.0,True
+qaryet 14 el azima,421641,Latin,0,E5,2455,12004549.0,True
+qaryet 14 el azima,421641,Latin,0,Fixed hybrid,10,421642.0,True
+qaryet 14 el azima,421641,Latin,0,Fixed four features,17,421642.0,True
+qaryet 14 el azima,421641,Latin,0,Improved fuzzy,96,421642.0,True
+qaryet 14 el azima,421641,Latin,0,Simple hybrid,23,421642.0,True
+qaryet 14 el azima,421641,Latin,0,Improved hybrid,25,421642.0,True
+3ezbet el nakhl,432900,Arabizi,0,Exact,0,,True
+3ezbet el nakhl,432900,Arabizi,0,Raw fuzzy,54,414031.0,True
+3ezbet el nakhl,432900,Arabizi,0,Fuzzy,147,414031.0,True
+3ezbet el nakhl,432900,Arabizi,0,TFIDF,12,414031.0,True
+3ezbet el nakhl,432900,Arabizi,0,E5,173,11547619.0,True
+3ezbet el nakhl,432900,Arabizi,0,Fixed hybrid,14,414031.0,True
+3ezbet el nakhl,432900,Arabizi,0,Fixed four features,29,414031.0,True
+3ezbet el nakhl,432900,Arabizi,0,Improved fuzzy,147,414031.0,True
+3ezbet el nakhl,432900,Arabizi,0,Simple hybrid,27,414031.0,True
+3ezbet el nakhl,432900,Arabizi,0,Improved hybrid,30,414031.0,True
+الماي,360709,Arabic,0,Exact,1,360709.0,True
+الماي,360709,Arabic,0,Raw fuzzy,1,360709.0,True
+الماي,360709,Arabic,0,Fuzzy,1,360709.0,True
+الماي,360709,Arabic,0,TFIDF,1,360709.0,True
+الماي,360709,Arabic,0,E5,1,360709.0,True
+الماي,360709,Arabic,0,Fixed hybrid,1,360709.0,True
+الماي,360709,Arabic,0,Fixed four features,1,360709.0,True
+الماي,360709,Arabic,0,Improved fuzzy,1,360709.0,True
+الماي,360709,Arabic,0,Simple hybrid,1,360709.0,True
+الماي,360709,Arabic,0,Improved hybrid,1,360709.0,True
+ezbet mahmoud dayhom,434257,Latin,0,Exact,0,,True
+ezbet mahmoud dayhom,434257,Latin,0,Raw fuzzy,1,434257.0,True
+ezbet mahmoud dayhom,434257,Latin,0,Fuzzy,1,434257.0,True
+ezbet mahmoud dayhom,434257,Latin,0,TFIDF,1,434257.0,True
+ezbet mahmoud dayhom,434257,Latin,0,E5,1,434257.0,True
+ezbet mahmoud dayhom,434257,Latin,0,Fixed hybrid,1,434257.0,True
+ezbet mahmoud dayhom,434257,Latin,0,Fixed four features,1,434257.0,True
+ezbet mahmoud dayhom,434257,Latin,0,Improved fuzzy,1,434257.0,True
+ezbet mahmoud dayhom,434257,Latin,0,Simple hybrid,1,434257.0,True
+ezbet mahmoud dayhom,434257,Latin,0,Improved hybrid,1,434257.0,True
+منشاة صهبره,352370,Arabic,0,Exact,0,,True
+منشاة صهبره,352370,Arabic,0,Raw fuzzy,1,352370.0,True
+منشاة صهبره,352370,Arabic,0,Fuzzy,1,352370.0,True
+منشاة صهبره,352370,Arabic,0,TFIDF,1,352370.0,True
+منشاة صهبره,352370,Arabic,0,E5,1,352370.0,True
+منشاة صهبره,352370,Arabic,0,Fixed hybrid,1,352370.0,True
+منشاة صهبره,352370,Arabic,0,Fixed four features,1,352370.0,True
+منشاة صهبره,352370,Arabic,0,Improved fuzzy,1,352370.0,True
+منشاة صهبره,352370,Arabic,0,Simple hybrid,1,352370.0,True
+منشاة صهبره,352370,Arabic,0,Improved hybrid,1,352370.0,True
+nag3 el 7ezin,351494,Arabizi,0,Exact,0,,True
+nag3 el 7ezin,351494,Arabizi,0,Raw fuzzy,9,351651.0,True
+nag3 el 7ezin,351494,Arabizi,0,Fuzzy,2,351651.0,True
+nag3 el 7ezin,351494,Arabizi,0,TFIDF,136,351489.0,True
+nag3 el 7ezin,351494,Arabizi,0,E5,148,8361299.0,True
+nag3 el 7ezin,351494,Arabizi,0,Fixed hybrid,3,351651.0,True
+nag3 el 7ezin,351494,Arabizi,0,Fixed four features,1,351494.0,True
+nag3 el 7ezin,351494,Arabizi,0,Improved fuzzy,1,351494.0,True
+nag3 el 7ezin,351494,Arabizi,0,Simple hybrid,3,351475.0,True
+nag3 el 7ezin,351494,Arabizi,0,Improved hybrid,1,351494.0,True
+عزبة el ghobaisy,11547554,Mixed,0,Exact,0,,True
+عزبة el ghobaisy,11547554,Mixed,0,Raw fuzzy,914,356014.0,True
+عزبة el ghobaisy,11547554,Mixed,0,Fuzzy,254,351639.0,True
+عزبة el ghobaisy,11547554,Mixed,0,TFIDF,1710,352236.0,True
+عزبة el ghobaisy,11547554,Mixed,0,E5,3,357500.0,True
+عزبة el ghobaisy,11547554,Mixed,0,Fixed hybrid,41,352236.0,True
+عزبة el ghobaisy,11547554,Mixed,0,Fixed four features,19,361306.0,True
+عزبة el ghobaisy,11547554,Mixed,0,Improved fuzzy,4,8069032.0,True
+عزبة el ghobaisy,11547554,Mixed,0,Simple hybrid,29,352236.0,True
+عزبة el ghobaisy,11547554,Mixed,0,Improved hybrid,2,8069032.0,True
+awlad taw2 shar2,359589,Arabizi,0,Exact,0,,True
+awlad taw2 shar2,359589,Arabizi,0,Raw fuzzy,2,359590.0,True
+awlad taw2 shar2,359589,Arabizi,0,Fuzzy,1,359589.0,True
+awlad taw2 shar2,359589,Arabizi,0,TFIDF,1,359589.0,True
+awlad taw2 shar2,359589,Arabizi,0,E5,1,359589.0,True
+awlad taw2 shar2,359589,Arabizi,0,Fixed hybrid,1,359589.0,True
+awlad taw2 shar2,359589,Arabizi,0,Fixed four features,1,359589.0,True
+awlad taw2 shar2,359589,Arabizi,0,Improved fuzzy,2,359588.0,True
+awlad taw2 shar2,359589,Arabizi,0,Simple hybrid,1,359589.0,True
+awlad taw2 shar2,359589,Arabizi,0,Improved hybrid,1,359589.0,True
+عزبه شحاته ابو النجا,11547575,Arabic,0,Exact,0,,True
+عزبه شحاته ابو النجا,11547575,Arabic,0,Raw fuzzy,1,11547575.0,True
+عزبه شحاته ابو النجا,11547575,Arabic,0,Fuzzy,1,11547575.0,True
+عزبه شحاته ابو النجا,11547575,Arabic,0,TFIDF,1,11547575.0,True
+عزبه شحاته ابو النجا,11547575,Arabic,0,E5,1,11547575.0,True
+عزبه شحاته ابو النجا,11547575,Arabic,0,Fixed hybrid,1,11547575.0,True
+عزبه شحاته ابو النجا,11547575,Arabic,0,Fixed four features,1,11547575.0,True
+عزبه شحاته ابو النجا,11547575,Arabic,0,Improved fuzzy,1,11547575.0,True
+عزبه شحاته ابو النجا,11547575,Arabic,0,Simple hybrid,1,11547575.0,True
+عزبه شحاته ابو النجا,11547575,Arabic,0,Improved hybrid,1,11547575.0,True
+bedeen,358863,Latin,0,Exact,0,,True
+bedeen,358863,Latin,0,Raw fuzzy,1,358863.0,True
+bedeen,358863,Latin,0,Fuzzy,2,358639.0,True
+bedeen,358863,Latin,0,TFIDF,4555,449786.0,True
+bedeen,358863,Latin,0,E5,132,359168.0,True
+bedeen,358863,Latin,0,Fixed hybrid,15,449786.0,True
+bedeen,358863,Latin,0,Fixed four features,8,358639.0,True
+bedeen,358863,Latin,0,Improved fuzzy,2,358639.0,True
+bedeen,358863,Latin,0,Simple hybrid,3,358639.0,True
+bedeen,358863,Latin,0,Improved hybrid,2,358639.0,True
+el shobak el gharby,360008,Latin,0,Exact,0,,True
+el shobak el gharby,360008,Latin,0,Raw fuzzy,1,360008.0,True
+el shobak el gharby,360008,Latin,0,Fuzzy,1,360008.0,True
+el shobak el gharby,360008,Latin,0,TFIDF,1,360008.0,True
+el shobak el gharby,360008,Latin,0,E5,1,360008.0,True
+el shobak el gharby,360008,Latin,0,Fixed hybrid,1,360008.0,True
+el shobak el gharby,360008,Latin,0,Fixed four features,1,360008.0,True
+el shobak el gharby,360008,Latin,0,Improved fuzzy,1,360008.0,True
+el shobak el gharby,360008,Latin,0,Simple hybrid,1,360008.0,True
+el shobak el gharby,360008,Latin,0,Improved hybrid,1,360008.0,True
+gorgy matta,432875,Latin,0,Exact,0,,True
+gorgy matta,432875,Latin,0,Raw fuzzy,5,8624811.0,True
+gorgy matta,432875,Latin,0,Fuzzy,1,432875.0,True
+gorgy matta,432875,Latin,0,TFIDF,2,10337272.0,True
+gorgy matta,432875,Latin,0,E5,1,432875.0,True
+gorgy matta,432875,Latin,0,Fixed hybrid,2,10337272.0,True
+gorgy matta,432875,Latin,0,Fixed four features,1,432875.0,True
+gorgy matta,432875,Latin,0,Improved fuzzy,1,432875.0,True
+gorgy matta,432875,Latin,0,Simple hybrid,1,432875.0,True
+gorgy matta,432875,Latin,0,Improved hybrid,1,432875.0,True
+3ezbet el hageen,416067,Arabizi,0,Exact,0,,False
+3ezbet el hageen,416067,Arabizi,0,Raw fuzzy,302,347830.0,False
+3ezbet el hageen,416067,Arabizi,0,Fuzzy,341,355382.0,False
+3ezbet el hageen,416067,Arabizi,0,TFIDF,1419,357487.0,False
+3ezbet el hageen,416067,Arabizi,0,E5,345,357487.0,False
+3ezbet el hageen,416067,Arabizi,0,Fixed hybrid,0,8556348.0,False
+3ezbet el hageen,416067,Arabizi,0,Fixed four features,0,355382.0,False
+3ezbet el hageen,416067,Arabizi,0,Improved fuzzy,341,355382.0,False
+3ezbet el hageen,416067,Arabizi,0,Simple hybrid,0,8556348.0,False
+3ezbet el hageen,416067,Arabizi,0,Improved hybrid,0,355382.0,False
+حصه الغنيمي,355864,Arabic,0,Exact,0,,True
+حصه الغنيمي,355864,Arabic,0,Raw fuzzy,1,355864.0,True
+حصه الغنيمي,355864,Arabic,0,Fuzzy,1,355864.0,True
+حصه الغنيمي,355864,Arabic,0,TFIDF,4,361282.0,True
+حصه الغنيمي,355864,Arabic,0,E5,1,355864.0,True
+حصه الغنيمي,355864,Arabic,0,Fixed hybrid,1,355864.0,True
+حصه الغنيمي,355864,Arabic,0,Fixed four features,1,355864.0,True
+حصه الغنيمي,355864,Arabic,0,Improved fuzzy,1,355864.0,True
+حصه الغنيمي,355864,Arabic,0,Simple hybrid,1,355864.0,True
+حصه الغنيمي,355864,Arabic,0,Improved hybrid,1,355864.0,True
+el masha3la,360730,Arabizi,0,Exact,0,,True
+el masha3la,360730,Arabizi,0,Raw fuzzy,1,360730.0,True
+el masha3la,360730,Arabizi,0,Fuzzy,1,360730.0,True
+el masha3la,360730,Arabizi,0,TFIDF,1,360730.0,True
+el masha3la,360730,Arabizi,0,E5,1,360730.0,True
+el masha3la,360730,Arabizi,0,Fixed hybrid,1,360730.0,True
+el masha3la,360730,Arabizi,0,Fixed four features,1,360730.0,True
+el masha3la,360730,Arabizi,0,Improved fuzzy,1,360730.0,True
+el masha3la,360730,Arabizi,0,Simple hybrid,1,360730.0,True
+el masha3la,360730,Arabizi,0,Improved hybrid,1,360730.0,True
+nazlet el batran,351213,Latin,0,Exact,1,351213.0,True
+nazlet el batran,351213,Latin,0,Raw fuzzy,1,351213.0,True
+nazlet el batran,351213,Latin,0,Fuzzy,1,351213.0,True
+nazlet el batran,351213,Latin,0,TFIDF,1,351213.0,True
+nazlet el batran,351213,Latin,0,E5,1,351213.0,True
+nazlet el batran,351213,Latin,0,Fixed hybrid,1,351213.0,True
+nazlet el batran,351213,Latin,0,Fixed four features,1,351213.0,True
+nazlet el batran,351213,Latin,0,Improved fuzzy,1,351213.0,True
+nazlet el batran,351213,Latin,0,Simple hybrid,1,351213.0,True
+nazlet el batran,351213,Latin,0,Improved hybrid,1,351213.0,True
+عزبه كسابر,421248,Arabic,0,Exact,0,,True
+عزبه كسابر,421248,Arabic,0,Raw fuzzy,1,421248.0,True
+عزبه كسابر,421248,Arabic,0,Fuzzy,1,421248.0,True
+عزبه كسابر,421248,Arabic,0,TFIDF,1,421248.0,True
+عزبه كسابر,421248,Arabic,0,E5,1,421248.0,True
+عزبه كسابر,421248,Arabic,0,Fixed hybrid,1,421248.0,True
+عزبه كسابر,421248,Arabic,0,Fixed four features,1,421248.0,True
+عزبه كسابر,421248,Arabic,0,Improved fuzzy,1,421248.0,True
+عزبه كسابر,421248,Arabic,0,Simple hybrid,1,421248.0,True
+عزبه كسابر,421248,Arabic,0,Improved hybrid,1,421248.0,True
+ezbet kom el boos,357267,Latin,0,Exact,0,,True
+ezbet kom el boos,357267,Latin,0,Raw fuzzy,2,355336.0,True
+ezbet kom el boos,357267,Latin,0,Fuzzy,1,357267.0,True
+ezbet kom el boos,357267,Latin,0,TFIDF,1,357267.0,True
+ezbet kom el boos,357267,Latin,0,E5,1,357267.0,True
+ezbet kom el boos,357267,Latin,0,Fixed hybrid,1,357267.0,True
+ezbet kom el boos,357267,Latin,0,Fixed four features,1,357267.0,True
+ezbet kom el boos,357267,Latin,0,Improved fuzzy,1,357267.0,True
+ezbet kom el boos,357267,Latin,0,Simple hybrid,1,357267.0,True
+ezbet kom el boos,357267,Latin,0,Improved hybrid,1,357267.0,True
+almazaa,360706,Latin,0,Exact,0,,True
+almazaa,360706,Latin,0,Raw fuzzy,1,360706.0,True
+almazaa,360706,Latin,0,Fuzzy,1,360706.0,True
+almazaa,360706,Latin,0,TFIDF,1,360706.0,True
+almazaa,360706,Latin,0,E5,1,360706.0,True
+almazaa,360706,Latin,0,Fixed hybrid,1,360706.0,True
+almazaa,360706,Latin,0,Fixed four features,1,360706.0,True
+almazaa,360706,Latin,0,Improved fuzzy,1,360706.0,True
+almazaa,360706,Latin,0,Simple hybrid,1,360706.0,True
+almazaa,360706,Latin,0,Improved hybrid,1,360706.0,True
+الحظاره الكبري,11545810,Arabic,0,Exact,0,,True
+الحظاره الكبري,11545810,Arabic,0,Raw fuzzy,1,11545810.0,True
+الحظاره الكبري,11545810,Arabic,0,Fuzzy,1,11545810.0,True
+الحظاره الكبري,11545810,Arabic,0,TFIDF,1,11545810.0,True
+الحظاره الكبري,11545810,Arabic,0,E5,1,11545810.0,True
+الحظاره الكبري,11545810,Arabic,0,Fixed hybrid,1,11545810.0,True
+الحظاره الكبري,11545810,Arabic,0,Fixed four features,1,11545810.0,True
+الحظاره الكبري,11545810,Arabic,0,Improved fuzzy,1,11545810.0,True
+الحظاره الكبري,11545810,Arabic,0,Simple hybrid,1,11545810.0,True
+الحظاره الكبري,11545810,Arabic,0,Improved hybrid,1,11545810.0,True
+3ezbet mohamed 3abd el ba2y,357216,Arabizi,0,Exact,0,,True
+3ezbet mohamed 3abd el ba2y,357216,Arabizi,0,Raw fuzzy,3,9616699.0,True
+3ezbet mohamed 3abd el ba2y,357216,Arabizi,0,Fuzzy,1,357216.0,True
+3ezbet mohamed 3abd el ba2y,357216,Arabizi,0,TFIDF,1,357216.0,True
+3ezbet mohamed 3abd el ba2y,357216,Arabizi,0,E5,20,11547619.0,True
+3ezbet mohamed 3abd el ba2y,357216,Arabizi,0,Fixed hybrid,1,357216.0,True
+3ezbet mohamed 3abd el ba2y,357216,Arabizi,0,Fixed four features,1,357216.0,True
+3ezbet mohamed 3abd el ba2y,357216,Arabizi,0,Improved fuzzy,1,357216.0,True
+3ezbet mohamed 3abd el ba2y,357216,Arabizi,0,Simple hybrid,1,357216.0,True
+3ezbet mohamed 3abd el ba2y,357216,Arabizi,0,Improved hybrid,1,357216.0,True
+خارفه,353689,Arabic,0,Exact,0,,True
+خارفه,353689,Arabic,0,Raw fuzzy,1,353689.0,True
+خارفه,353689,Arabic,0,Fuzzy,1,353689.0,True
+خارفه,353689,Arabic,0,TFIDF,1,353689.0,True
+خارفه,353689,Arabic,0,E5,1,353689.0,True
+خارفه,353689,Arabic,0,Fixed hybrid,1,353689.0,True
+خارفه,353689,Arabic,0,Fixed four features,1,353689.0,True
+خارفه,353689,Arabic,0,Improved fuzzy,1,353689.0,True
+خارفه,353689,Arabic,0,Simple hybrid,1,353689.0,True
+خارفه,353689,Arabic,0,Improved hybrid,1,353689.0,True
+عزبة mohamed hagag,8068958,Mixed,0,Exact,0,,True
+عزبة mohamed hagag,8068958,Mixed,0,Raw fuzzy,302,351510.0,True
+عزبة mohamed hagag,8068958,Mixed,0,Fuzzy,12,352433.0,True
+عزبة mohamed hagag,8068958,Mixed,0,TFIDF,104,361255.0,True
+عزبة mohamed hagag,8068958,Mixed,0,E5,17,8624307.0,True
+عزبة mohamed hagag,8068958,Mixed,0,Fixed hybrid,20,347794.0,True
+عزبة mohamed hagag,8068958,Mixed,0,Fixed four features,3,415902.0,True
+عزبة mohamed hagag,8068958,Mixed,0,Improved fuzzy,6,415902.0,True
+عزبة mohamed hagag,8068958,Mixed,0,Simple hybrid,2,415902.0,True
+عزبة mohamed hagag,8068958,Mixed,0,Improved hybrid,3,415902.0,True
+el 3asayat,433018,Arabizi,0,Exact,0,,False
+el 3asayat,433018,Arabizi,0,Raw fuzzy,59,360612.0,False
+el 3asayat,433018,Arabizi,0,Fuzzy,32,360353.0,False
+el 3asayat,433018,Arabizi,0,TFIDF,240,361495.0,False
+el 3asayat,433018,Arabizi,0,E5,625,8361299.0,False
+el 3asayat,433018,Arabizi,0,Fixed hybrid,0,361495.0,False
+el 3asayat,433018,Arabizi,0,Fixed four features,0,361495.0,False
+el 3asayat,433018,Arabizi,0,Improved fuzzy,32,360353.0,False
+el 3asayat,433018,Arabizi,0,Simple hybrid,0,361495.0,False
+el 3asayat,433018,Arabizi,0,Improved hybrid,0,360612.0,False
+عزبه الفرنساويه,415151,Arabic,0,Exact,0,,True
+عزبه الفرنساويه,415151,Arabic,0,Raw fuzzy,2,356972.0,True
+عزبه الفرنساويه,415151,Arabic,0,Fuzzy,2,356972.0,True
+عزبه الفرنساويه,415151,Arabic,0,TFIDF,2,356972.0,True
+عزبه الفرنساويه,415151,Arabic,0,E5,2,356972.0,True
+عزبه الفرنساويه,415151,Arabic,0,Fixed hybrid,2,356972.0,True
+عزبه الفرنساويه,415151,Arabic,0,Fixed four features,2,356972.0,True
+عزبه الفرنساويه,415151,Arabic,0,Improved fuzzy,2,356972.0,True
+عزبه الفرنساويه,415151,Arabic,0,Simple hybrid,2,356972.0,True
+عزبه الفرنساويه,415151,Arabic,0,Improved hybrid,2,356972.0,True
+kafr el shar2aweya el sonayta,354508,Arabizi,0,Exact,0,,True
+kafr el shar2aweya el sonayta,354508,Arabizi,0,Raw fuzzy,1,354508.0,True
+kafr el shar2aweya el sonayta,354508,Arabizi,0,Fuzzy,1,354508.0,True
+kafr el shar2aweya el sonayta,354508,Arabizi,0,TFIDF,9,354308.0,True
+kafr el shar2aweya el sonayta,354508,Arabizi,0,E5,1,354508.0,True
+kafr el shar2aweya el sonayta,354508,Arabizi,0,Fixed hybrid,1,354508.0,True
+kafr el shar2aweya el sonayta,354508,Arabizi,0,Fixed four features,1,354508.0,True
+kafr el shar2aweya el sonayta,354508,Arabizi,0,Improved fuzzy,1,354508.0,True
+kafr el shar2aweya el sonayta,354508,Arabizi,0,Simple hybrid,1,354508.0,True
+kafr el shar2aweya el sonayta,354508,Arabizi,0,Improved hybrid,1,354508.0,True
+3ezbet abo kela,419842,Arabizi,0,Exact,0,,False
+3ezbet abo kela,419842,Arabizi,0,Raw fuzzy,493,420778.0,False
+3ezbet abo kela,419842,Arabizi,0,Fuzzy,73,357576.0,False
+3ezbet abo kela,419842,Arabizi,0,TFIDF,945,421282.0,False
+3ezbet abo kela,419842,Arabizi,0,E5,455,345957.0,False
+3ezbet abo kela,419842,Arabizi,0,Fixed hybrid,0,357664.0,False
+3ezbet abo kela,419842,Arabizi,0,Fixed four features,0,357664.0,False
+3ezbet abo kela,419842,Arabizi,0,Improved fuzzy,49,357576.0,False
+3ezbet abo kela,419842,Arabizi,0,Simple hybrid,0,357664.0,False
+3ezbet abo kela,419842,Arabizi,0,Improved hybrid,0,357576.0,False
+دموه السباخ,419589,Arabic,0,Exact,0,,True
+دموه السباخ,419589,Arabic,0,Raw fuzzy,1,419589.0,True
+دموه السباخ,419589,Arabic,0,Fuzzy,1,419589.0,True
+دموه السباخ,419589,Arabic,0,TFIDF,1,419589.0,True
+دموه السباخ,419589,Arabic,0,E5,1,419589.0,True
+دموه السباخ,419589,Arabic,0,Fixed hybrid,1,419589.0,True
+دموه السباخ,419589,Arabic,0,Fixed four features,1,419589.0,True
+دموه السباخ,419589,Arabic,0,Improved fuzzy,1,419589.0,True
+دموه السباخ,419589,Arabic,0,Simple hybrid,1,419589.0,True
+دموه السباخ,419589,Arabic,0,Improved hybrid,1,419589.0,True
+عزبة el sekka el hadid,415041,Mixed,0,Exact,0,,True
+عزبة el sekka el hadid,415041,Mixed,0,Raw fuzzy,32,349392.0,True
+عزبة el sekka el hadid,415041,Mixed,0,Fuzzy,14,351513.0,True
+عزبة el sekka el hadid,415041,Mixed,0,TFIDF,10,354679.0,True
+عزبة el sekka el hadid,415041,Mixed,0,E5,98,7802749.0,True
+عزبة el sekka el hadid,415041,Mixed,0,Fixed hybrid,4,354679.0,True
+عزبة el sekka el hadid,415041,Mixed,0,Fixed four features,3,354679.0,True
+عزبة el sekka el hadid,415041,Mixed,0,Improved fuzzy,1,415041.0,True
+عزبة el sekka el hadid,415041,Mixed,0,Simple hybrid,3,354679.0,True
+عزبة el sekka el hadid,415041,Mixed,0,Improved hybrid,1,415041.0,True
+النبوي المهندس,408918,Arabic,0,Exact,1,408918.0,True
+النبوي المهندس,408918,Arabic,0,Raw fuzzy,1,408918.0,True
+النبوي المهندس,408918,Arabic,0,Fuzzy,1,408918.0,True
+النبوي المهندس,408918,Arabic,0,TFIDF,1,408918.0,True
+النبوي المهندس,408918,Arabic,0,E5,1,408918.0,True
+النبوي المهندس,408918,Arabic,0,Fixed hybrid,1,408918.0,True
+النبوي المهندس,408918,Arabic,0,Fixed four features,1,408918.0,True
+النبوي المهندس,408918,Arabic,0,Improved fuzzy,1,408918.0,True
+النبوي المهندس,408918,Arabic,0,Simple hybrid,1,408918.0,True
+النبوي المهندس,408918,Arabic,0,Improved hybrid,1,408918.0,True
+3ezbet el kawthar,12153361,Arabizi,0,Exact,0,,True
+3ezbet el kawthar,12153361,Arabizi,0,Raw fuzzy,2,355397.0,True
+3ezbet el kawthar,12153361,Arabizi,0,Fuzzy,12,355397.0,True
+3ezbet el kawthar,12153361,Arabizi,0,TFIDF,1,12153361.0,True
+3ezbet el kawthar,12153361,Arabizi,0,E5,302,8361299.0,True
+3ezbet el kawthar,12153361,Arabizi,0,Fixed hybrid,1,12153361.0,True
+3ezbet el kawthar,12153361,Arabizi,0,Fixed four features,1,12153361.0,True
+3ezbet el kawthar,12153361,Arabizi,0,Improved fuzzy,12,355397.0,True
+3ezbet el kawthar,12153361,Arabizi,0,Simple hybrid,1,12153361.0,True
+3ezbet el kawthar,12153361,Arabizi,0,Improved hybrid,5,355397.0,True
+قرية 2 7,8361002,Arabic,0,Exact,0,,True
+قرية 2 7,8361002,Arabic,0,Raw fuzzy,83,7763092.0,True
+قرية 2 7,8361002,Arabic,0,Fuzzy,18,7781301.0,True
+قرية 2 7,8361002,Arabic,0,TFIDF,9,7780687.0,True
+قرية 2 7,8361002,Arabic,0,E5,1,8361002.0,True
+قرية 2 7,8361002,Arabic,0,Fixed hybrid,11,7781301.0,True
+قرية 2 7,8361002,Arabic,0,Fixed four features,9,7781301.0,True
+قرية 2 7,8361002,Arabic,0,Improved fuzzy,2,7781301.0,True
+قرية 2 7,8361002,Arabic,0,Simple hybrid,3,7781301.0,True
+قرية 2 7,8361002,Arabic,0,Improved hybrid,2,7781301.0,True
+nag3 el hesh,351622,Arabizi,0,Exact,0,,True
+nag3 el hesh,351622,Arabizi,0,Raw fuzzy,3,349939.0,True
+nag3 el hesh,351622,Arabizi,0,Fuzzy,2,351496.0,True
+nag3 el hesh,351622,Arabizi,0,TFIDF,5,361160.0,True
+nag3 el hesh,351622,Arabizi,0,E5,1,351622.0,True
+nag3 el hesh,351622,Arabizi,0,Fixed hybrid,1,351622.0,True
+nag3 el hesh,351622,Arabizi,0,Fixed four features,1,351622.0,True
+nag3 el hesh,351622,Arabizi,0,Improved fuzzy,2,351496.0,True
+nag3 el hesh,351622,Arabizi,0,Simple hybrid,1,351622.0,True
+nag3 el hesh,351622,Arabizi,0,Improved hybrid,1,351622.0,True
+el 7ay el tamen,8019323,Arabizi,0,Exact,0,,True
+el 7ay el tamen,8019323,Arabizi,0,Raw fuzzy,1,8019323.0,True
+el 7ay el tamen,8019323,Arabizi,0,Fuzzy,28,361612.0,True
+el 7ay el tamen,8019323,Arabizi,0,TFIDF,2435,354401.0,True
+el 7ay el tamen,8019323,Arabizi,0,E5,3550,432890.0,True
+el 7ay el tamen,8019323,Arabizi,0,Fixed hybrid,42,361612.0,True
+el 7ay el tamen,8019323,Arabizi,0,Fixed four features,27,361612.0,True
+el 7ay el tamen,8019323,Arabizi,0,Improved fuzzy,9,361612.0,True
+el 7ay el tamen,8019323,Arabizi,0,Simple hybrid,37,361612.0,True
+el 7ay el tamen,8019323,Arabizi,0,Improved hybrid,9,361612.0,True
+نجع القنبره,434571,Arabic,0,Exact,0,,True
+نجع القنبره,434571,Arabic,0,Raw fuzzy,1,434571.0,True
+نجع القنبره,434571,Arabic,0,Fuzzy,1,434571.0,True
+نجع القنبره,434571,Arabic,0,TFIDF,1,434571.0,True
+نجع القنبره,434571,Arabic,0,E5,1,434571.0,True
+نجع القنبره,434571,Arabic,0,Fixed hybrid,1,434571.0,True
+نجع القنبره,434571,Arabic,0,Fixed four features,1,434571.0,True
+نجع القنبره,434571,Arabic,0,Improved fuzzy,1,434571.0,True
+نجع القنبره,434571,Arabic,0,Simple hybrid,1,434571.0,True
+نجع القنبره,434571,Arabic,0,Improved hybrid,1,434571.0,True
+عزبة اصلاح 16,12044154,Arabic,0,Exact,0,,True
+عزبة اصلاح 16,12044154,Arabic,0,Raw fuzzy,1847,416302.0,True
+عزبة اصلاح 16,12044154,Arabic,0,Fuzzy,730,416302.0,True
+عزبة اصلاح 16,12044154,Arabic,0,TFIDF,6,12044150.0,True
+عزبة اصلاح 16,12044154,Arabic,0,E5,1,12044154.0,True
+عزبة اصلاح 16,12044154,Arabic,0,Fixed hybrid,24,12044150.0,True
+عزبة اصلاح 16,12044154,Arabic,0,Fixed four features,25,12044150.0,True
+عزبة اصلاح 16,12044154,Arabic,0,Improved fuzzy,1074,416302.0,True
+عزبة اصلاح 16,12044154,Arabic,0,Simple hybrid,22,12044150.0,True
+عزبة اصلاح 16,12044154,Arabic,0,Improved hybrid,26,12044150.0,True
+el ma3sara,360735,Arabizi,0,Exact,0,,True
+el ma3sara,360735,Arabizi,0,Raw fuzzy,3,449760.0,True
+el ma3sara,360735,Arabizi,0,Fuzzy,4,449760.0,True
+el ma3sara,360735,Arabizi,0,TFIDF,4,449760.0,True
+el ma3sara,360735,Arabizi,0,E5,1,360735.0,True
+el ma3sara,360735,Arabizi,0,Fixed hybrid,2,449760.0,True
+el ma3sara,360735,Arabizi,0,Fixed four features,2,449760.0,True
+el ma3sara,360735,Arabizi,0,Improved fuzzy,3,360733.0,True
+el ma3sara,360735,Arabizi,0,Simple hybrid,2,449760.0,True
+el ma3sara,360735,Arabizi,0,Improved hybrid,1,360735.0,True
+ezbet el gharayma,357492,Latin,0,Exact,1,357492.0,True
+ezbet el gharayma,357492,Latin,0,Raw fuzzy,1,357492.0,True
+ezbet el gharayma,357492,Latin,0,Fuzzy,1,357492.0,True
+ezbet el gharayma,357492,Latin,0,TFIDF,1,357492.0,True
+ezbet el gharayma,357492,Latin,0,E5,1,357492.0,True
+ezbet el gharayma,357492,Latin,0,Fixed hybrid,1,357492.0,True
+ezbet el gharayma,357492,Latin,0,Fixed four features,1,357492.0,True
+ezbet el gharayma,357492,Latin,0,Improved fuzzy,1,357492.0,True
+ezbet el gharayma,357492,Latin,0,Simple hybrid,1,357492.0,True
+ezbet el gharayma,357492,Latin,0,Improved hybrid,1,357492.0,True
+عزبه العزيزيه,361485,Arabic,0,Exact,0,,True
+عزبه العزيزيه,361485,Arabic,0,Raw fuzzy,2,433317.0,True
+عزبه العزيزيه,361485,Arabic,0,Fuzzy,2,433317.0,True
+عزبه العزيزيه,361485,Arabic,0,TFIDF,2,433317.0,True
+عزبه العزيزيه,361485,Arabic,0,E5,1,361485.0,True
+عزبه العزيزيه,361485,Arabic,0,Fixed hybrid,2,433317.0,True
+عزبه العزيزيه,361485,Arabic,0,Fixed four features,2,433317.0,True
+عزبه العزيزيه,361485,Arabic,0,Improved fuzzy,2,433317.0,True
+عزبه العزيزيه,361485,Arabic,0,Simple hybrid,2,433317.0,True
+عزبه العزيزيه,361485,Arabic,0,Improved hybrid,2,433317.0,True
+3ezbet el shar2aweya,357388,Arabizi,0,Exact,0,,True
+3ezbet el shar2aweya,357388,Arabizi,0,Raw fuzzy,1,357388.0,True
+3ezbet el shar2aweya,357388,Arabizi,0,Fuzzy,1,357388.0,True
+3ezbet el shar2aweya,357388,Arabizi,0,TFIDF,5,357387.0,True
+3ezbet el shar2aweya,357388,Arabizi,0,E5,8,10194133.0,True
+3ezbet el shar2aweya,357388,Arabizi,0,Fixed hybrid,4,357387.0,True
+3ezbet el shar2aweya,357388,Arabizi,0,Fixed four features,3,357393.0,True
+3ezbet el shar2aweya,357388,Arabizi,0,Improved fuzzy,1,357388.0,True
+3ezbet el shar2aweya,357388,Arabizi,0,Simple hybrid,3,357393.0,True
+3ezbet el shar2aweya,357388,Arabizi,0,Improved hybrid,1,357388.0,True
+عزبة el 2obtan,415157,Mixed,0,Exact,0,,True
+عزبة el 2obtan,415157,Mixed,0,Raw fuzzy,91,7763058.0,True
+عزبة el 2obtan,415157,Mixed,0,Fuzzy,90,361354.0,True
+عزبة el 2obtan,415157,Mixed,0,TFIDF,3,358967.0,True
+عزبة el 2obtan,415157,Mixed,0,E5,571,419665.0,True
+عزبة el 2obtan,415157,Mixed,0,Fixed hybrid,7,361395.0,True
+عزبة el 2obtan,415157,Mixed,0,Fixed four features,1,415157.0,True
+عزبة el 2obtan,415157,Mixed,0,Improved fuzzy,2,360501.0,True
+عزبة el 2obtan,415157,Mixed,0,Simple hybrid,13,419665.0,True
+عزبة el 2obtan,415157,Mixed,0,Improved hybrid,1,415157.0,True
+المناخخ,410366,Arabic,0,Exact,0,,True
+المناخخ,410366,Arabic,0,Raw fuzzy,1,410366.0,True
+المناخخ,410366,Arabic,0,Fuzzy,1,410366.0,True
+المناخخ,410366,Arabic,0,TFIDF,1,410366.0,True
+المناخخ,410366,Arabic,0,E5,1,410366.0,True
+المناخخ,410366,Arabic,0,Fixed hybrid,1,410366.0,True
+المناخخ,410366,Arabic,0,Fixed four features,1,410366.0,True
+المناخخ,410366,Arabic,0,Improved fuzzy,1,410366.0,True
+المناخخ,410366,Arabic,0,Simple hybrid,1,410366.0,True
+المناخخ,410366,Arabic,0,Improved hybrid,1,410366.0,True
+kom shafe3,353808,Arabizi,0,Exact,0,,True
+kom shafe3,353808,Arabizi,0,Raw fuzzy,3,353888.0,True
+kom shafe3,353808,Arabizi,0,Fuzzy,1,353808.0,True
+kom shafe3,353808,Arabizi,0,TFIDF,1,353808.0,True
+kom shafe3,353808,Arabizi,0,E5,29,415092.0,True
+kom shafe3,353808,Arabizi,0,Fixed hybrid,1,353808.0,True
+kom shafe3,353808,Arabizi,0,Fixed four features,1,353808.0,True
+kom shafe3,353808,Arabizi,0,Improved fuzzy,1,353808.0,True
+kom shafe3,353808,Arabizi,0,Simple hybrid,1,353808.0,True
+kom shafe3,353808,Arabizi,0,Improved hybrid,1,353808.0,True
+عزبه مظلوم,419732,Arabic,0,Exact,0,,True
+عزبه مظلوم,419732,Arabic,0,Raw fuzzy,1,419732.0,True
+عزبه مظلوم,419732,Arabic,0,Fuzzy,1,419732.0,True
+عزبه مظلوم,419732,Arabic,0,TFIDF,1,419732.0,True
+عزبه مظلوم,419732,Arabic,0,E5,1,419732.0,True
+عزبه مظلوم,419732,Arabic,0,Fixed hybrid,1,419732.0,True
+عزبه مظلوم,419732,Arabic,0,Fixed four features,1,419732.0,True
+عزبه مظلوم,419732,Arabic,0,Improved fuzzy,1,419732.0,True
+عزبه مظلوم,419732,Arabic,0,Simple hybrid,1,419732.0,True
+عزبه مظلوم,419732,Arabic,0,Improved hybrid,1,419732.0,True
+7amada,356293,Arabizi,0,Exact,0,,True
+7amada,356293,Arabizi,0,Raw fuzzy,1,356293.0,True
+7amada,356293,Arabizi,0,Fuzzy,1,356293.0,True
+7amada,356293,Arabizi,0,TFIDF,1,356293.0,True
+7amada,356293,Arabizi,0,E5,6203,415051.0,True
+7amada,356293,Arabizi,0,Fixed hybrid,1,356293.0,True
+7amada,356293,Arabizi,0,Fixed four features,1,356293.0,True
+7amada,356293,Arabizi,0,Improved fuzzy,1,356293.0,True
+7amada,356293,Arabizi,0,Simple hybrid,1,356293.0,True
+7amada,356293,Arabizi,0,Improved hybrid,1,356293.0,True
+baramya,359050,Latin,0,Exact,0,,True
+baramya,359050,Latin,0,Raw fuzzy,1,359050.0,True
+baramya,359050,Latin,0,Fuzzy,1,359050.0,True
+baramya,359050,Latin,0,TFIDF,63,355536.0,True
+baramya,359050,Latin,0,E5,1,359050.0,True
+baramya,359050,Latin,0,Fixed hybrid,3,355536.0,True
+baramya,359050,Latin,0,Fixed four features,2,361424.0,True
+baramya,359050,Latin,0,Improved fuzzy,1,359050.0,True
+baramya,359050,Latin,0,Simple hybrid,1,359050.0,True
+baramya,359050,Latin,0,Improved hybrid,1,359050.0,True
+3ezbet ragab abo bakr,11545625,Arabizi,0,Exact,0,,True
+3ezbet ragab abo bakr,11545625,Arabizi,0,Raw fuzzy,1,11545625.0,True
+3ezbet ragab abo bakr,11545625,Arabizi,0,Fuzzy,1,11545625.0,True
+3ezbet ragab abo bakr,11545625,Arabizi,0,TFIDF,8,354131.0,True
+3ezbet ragab abo bakr,11545625,Arabizi,0,E5,17,10194119.0,True
+3ezbet ragab abo bakr,11545625,Arabizi,0,Fixed hybrid,1,11545625.0,True
+3ezbet ragab abo bakr,11545625,Arabizi,0,Fixed four features,1,11545625.0,True
+3ezbet ragab abo bakr,11545625,Arabizi,0,Improved fuzzy,1,11545625.0,True
+3ezbet ragab abo bakr,11545625,Arabizi,0,Simple hybrid,1,11545625.0,True
+3ezbet ragab abo bakr,11545625,Arabizi,0,Improved hybrid,1,11545625.0,True
+عزبة ragheb wahba,10645289,Mixed,0,Exact,0,,True
+عزبة ragheb wahba,10645289,Mixed,0,Raw fuzzy,1,10645289.0,True
+عزبة ragheb wahba,10645289,Mixed,0,Fuzzy,1,10645289.0,True
+عزبة ragheb wahba,10645289,Mixed,0,TFIDF,1,10645289.0,True
+عزبة ragheb wahba,10645289,Mixed,0,E5,2,357306.0,True
+عزبة ragheb wahba,10645289,Mixed,0,Fixed hybrid,1,10645289.0,True
+عزبة ragheb wahba,10645289,Mixed,0,Fixed four features,1,10645289.0,True
+عزبة ragheb wahba,10645289,Mixed,0,Improved fuzzy,1,10645289.0,True
+عزبة ragheb wahba,10645289,Mixed,0,Simple hybrid,1,10645289.0,True
+عزبة ragheb wahba,10645289,Mixed,0,Improved hybrid,1,10645289.0,True
+zawyet ghazal,346088,Latin,0,Exact,1,346088.0,True
+zawyet ghazal,346088,Latin,0,Raw fuzzy,1,346088.0,True
+zawyet ghazal,346088,Latin,0,Fuzzy,1,346088.0,True
+zawyet ghazal,346088,Latin,0,TFIDF,1,346088.0,True
+zawyet ghazal,346088,Latin,0,E5,1,346088.0,True
+zawyet ghazal,346088,Latin,0,Fixed hybrid,1,346088.0,True
+zawyet ghazal,346088,Latin,0,Fixed four features,1,346088.0,True
+zawyet ghazal,346088,Latin,0,Improved fuzzy,1,346088.0,True
+zawyet ghazal,346088,Latin,0,Simple hybrid,1,346088.0,True
+zawyet ghazal,346088,Latin,0,Improved hybrid,1,346088.0,True
+عزبه الكرداوي,416218,Arabic,0,Exact,0,,True
+عزبه الكرداوي,416218,Arabic,0,Raw fuzzy,1,416218.0,True
+عزبه الكرداوي,416218,Arabic,0,Fuzzy,1,416218.0,True
+عزبه الكرداوي,416218,Arabic,0,TFIDF,1,416218.0,True
+عزبه الكرداوي,416218,Arabic,0,E5,1,416218.0,True
+عزبه الكرداوي,416218,Arabic,0,Fixed hybrid,1,416218.0,True
+عزبه الكرداوي,416218,Arabic,0,Fixed four features,1,416218.0,True
+عزبه الكرداوي,416218,Arabic,0,Improved fuzzy,1,416218.0,True
+عزبه الكرداوي,416218,Arabic,0,Simple hybrid,1,416218.0,True
+عزبه الكرداوي,416218,Arabic,0,Improved hybrid,1,416218.0,True
+belmesht,358825,Latin,0,Exact,0,,True
+belmesht,358825,Latin,0,Raw fuzzy,1,358825.0,True
+belmesht,358825,Latin,0,Fuzzy,1,358825.0,True
+belmesht,358825,Latin,0,TFIDF,9,358155.0,True
+belmesht,358825,Latin,0,E5,1,358825.0,True
+belmesht,358825,Latin,0,Fixed hybrid,1,358825.0,True
+belmesht,358825,Latin,0,Fixed four features,1,358825.0,True
+belmesht,358825,Latin,0,Improved fuzzy,1,358825.0,True
+belmesht,358825,Latin,0,Simple hybrid,1,358825.0,True
+belmesht,358825,Latin,0,Improved hybrid,1,358825.0,True
+3eshash tayeb salama,346451,Arabizi,0,Exact,0,,True
+3eshash tayeb salama,346451,Arabizi,0,Raw fuzzy,1,346451.0,True
+3eshash tayeb salama,346451,Arabizi,0,Fuzzy,1,346451.0,True
+3eshash tayeb salama,346451,Arabizi,0,TFIDF,1,346451.0,True
+3eshash tayeb salama,346451,Arabizi,0,E5,18,10194133.0,True
+3eshash tayeb salama,346451,Arabizi,0,Fixed hybrid,1,346451.0,True
+3eshash tayeb salama,346451,Arabizi,0,Fixed four features,1,346451.0,True
+3eshash tayeb salama,346451,Arabizi,0,Improved fuzzy,1,346451.0,True
+3eshash tayeb salama,346451,Arabizi,0,Simple hybrid,1,346451.0,True
+3eshash tayeb salama,346451,Arabizi,0,Improved hybrid,1,346451.0,True
+القريه العاشره ابيس,8361461,Arabic,0,Exact,0,,True
+القريه العاشره ابيس,8361461,Arabic,0,Raw fuzzy,1,8361461.0,True
+القريه العاشره ابيس,8361461,Arabic,0,Fuzzy,1,8361461.0,True
+القريه العاشره ابيس,8361461,Arabic,0,TFIDF,1,8361461.0,True
+القريه العاشره ابيس,8361461,Arabic,0,E5,1,8361461.0,True
+القريه العاشره ابيس,8361461,Arabic,0,Fixed hybrid,1,8361461.0,True
+القريه العاشره ابيس,8361461,Arabic,0,Fixed four features,1,8361461.0,True
+القريه العاشره ابيس,8361461,Arabic,0,Improved fuzzy,1,8361461.0,True
+القريه العاشره ابيس,8361461,Arabic,0,Simple hybrid,1,8361461.0,True
+القريه العاشره ابيس,8361461,Arabic,0,Improved hybrid,1,8361461.0,True
+nag3 radwan,351546,Arabizi,0,Exact,0,,True
+nag3 radwan,351546,Arabizi,0,Raw fuzzy,1,351546.0,True
+nag3 radwan,351546,Arabizi,0,Fuzzy,1,351546.0,True
+nag3 radwan,351546,Arabizi,0,TFIDF,3,12153364.0,True
+nag3 radwan,351546,Arabizi,0,E5,1,351546.0,True
+nag3 radwan,351546,Arabizi,0,Fixed hybrid,1,351546.0,True
+nag3 radwan,351546,Arabizi,0,Fixed four features,1,351546.0,True
+nag3 radwan,351546,Arabizi,0,Improved fuzzy,1,351546.0,True
+nag3 radwan,351546,Arabizi,0,Simple hybrid,1,351546.0,True
+nag3 radwan,351546,Arabizi,0,Improved hybrid,1,351546.0,True
+المدينه الجامعيه القديمه,415503,Arabic,0,Exact,0,,True
+المدينه الجامعيه القديمه,415503,Arabic,0,Raw fuzzy,1,415503.0,True
+المدينه الجامعيه القديمه,415503,Arabic,0,Fuzzy,1,415503.0,True
+المدينه الجامعيه القديمه,415503,Arabic,0,TFIDF,1,415503.0,True
+المدينه الجامعيه القديمه,415503,Arabic,0,E5,1,415503.0,True
+المدينه الجامعيه القديمه,415503,Arabic,0,Fixed hybrid,1,415503.0,True
+المدينه الجامعيه القديمه,415503,Arabic,0,Fixed four features,1,415503.0,True
+المدينه الجامعيه القديمه,415503,Arabic,0,Improved fuzzy,1,415503.0,True
+المدينه الجامعيه القديمه,415503,Arabic,0,Simple hybrid,1,415503.0,True
+المدينه الجامعيه القديمه,415503,Arabic,0,Improved hybrid,1,415503.0,True
+3ezbet doweib,433162,Arabizi,0,Exact,0,,False
+3ezbet doweib,433162,Arabizi,0,Raw fuzzy,374,357333.0,False
+3ezbet doweib,433162,Arabizi,0,Fuzzy,228,358302.0,False
+3ezbet doweib,433162,Arabizi,0,TFIDF,995,357558.0,False
+3ezbet doweib,433162,Arabizi,0,E5,21,12155399.0,False
+3ezbet doweib,433162,Arabizi,0,Fixed hybrid,0,357558.0,False
+3ezbet doweib,433162,Arabizi,0,Fixed four features,0,357558.0,False
+3ezbet doweib,433162,Arabizi,0,Improved fuzzy,159,358302.0,False
+3ezbet doweib,433162,Arabizi,0,Simple hybrid,0,357558.0,False
+3ezbet doweib,433162,Arabizi,0,Improved hybrid,0,358302.0,False
+dawwar osman boreik,358304,Latin,0,Exact,0,,True
+dawwar osman boreik,358304,Latin,0,Raw fuzzy,1,358304.0,True
+dawwar osman boreik,358304,Latin,0,Fuzzy,1,358304.0,True
+dawwar osman boreik,358304,Latin,0,TFIDF,1,358304.0,True
+dawwar osman boreik,358304,Latin,0,E5,1,358304.0,True
+dawwar osman boreik,358304,Latin,0,Fixed hybrid,1,358304.0,True
+dawwar osman boreik,358304,Latin,0,Fixed four features,1,358304.0,True
+dawwar osman boreik,358304,Latin,0,Improved fuzzy,1,358304.0,True
+dawwar osman boreik,358304,Latin,0,Simple hybrid,1,358304.0,True
+dawwar osman boreik,358304,Latin,0,Improved hybrid,1,358304.0,True
+governorate asyout,359781,Latin,0,Exact,0,,True
+governorate asyout,359781,Latin,0,Raw fuzzy,1,359781.0,True
+governorate asyout,359781,Latin,0,Fuzzy,1,359781.0,True
+governorate asyout,359781,Latin,0,TFIDF,2,359783.0,True
+governorate asyout,359781,Latin,0,E5,1,359781.0,True
+governorate asyout,359781,Latin,0,Fixed hybrid,1,359781.0,True
+governorate asyout,359781,Latin,0,Fixed four features,1,359781.0,True
+governorate asyout,359781,Latin,0,Improved fuzzy,1,359781.0,True
+governorate asyout,359781,Latin,0,Simple hybrid,1,359781.0,True
+governorate asyout,359781,Latin,0,Improved hybrid,1,359781.0,True
+برتس,358611,Arabic,0,Exact,0,,True
+برتس,358611,Arabic,0,Raw fuzzy,1,358611.0,True
+برتس,358611,Arabic,0,Fuzzy,1,358611.0,True
+برتس,358611,Arabic,0,TFIDF,28,421389.0,True
+برتس,358611,Arabic,0,E5,1,358611.0,True
+برتس,358611,Arabic,0,Fixed hybrid,1,358611.0,True
+برتس,358611,Arabic,0,Fixed four features,1,358611.0,True
+برتس,358611,Arabic,0,Improved fuzzy,1,358611.0,True
+برتس,358611,Arabic,0,Simple hybrid,1,358611.0,True
+برتس,358611,Arabic,0,Improved hybrid,1,358611.0,True
+sedy sa2r,12067981,Arabizi,0,Exact,0,,True
+sedy sa2r,12067981,Arabizi,0,Raw fuzzy,1,12067981.0,True
+sedy sa2r,12067981,Arabizi,0,Fuzzy,1,12067981.0,True
+sedy sa2r,12067981,Arabizi,0,TFIDF,3,348095.0,True
+sedy sa2r,12067981,Arabizi,0,E5,1,12067981.0,True
+sedy sa2r,12067981,Arabizi,0,Fixed hybrid,3,348095.0,True
+sedy sa2r,12067981,Arabizi,0,Fixed four features,3,348095.0,True
+sedy sa2r,12067981,Arabizi,0,Improved fuzzy,1,12067981.0,True
+sedy sa2r,12067981,Arabizi,0,Simple hybrid,3,348095.0,True
+sedy sa2r,12067981,Arabizi,0,Improved hybrid,1,12067981.0,True
+dashloot,358365,Latin,0,Exact,0,,True
+dashloot,358365,Latin,0,Raw fuzzy,1,358365.0,True
+dashloot,358365,Latin,0,Fuzzy,1,358365.0,True
+dashloot,358365,Latin,0,TFIDF,1,358365.0,True
+dashloot,358365,Latin,0,E5,1,358365.0,True
+dashloot,358365,Latin,0,Fixed hybrid,1,358365.0,True
+dashloot,358365,Latin,0,Fixed four features,1,358365.0,True
+dashloot,358365,Latin,0,Improved fuzzy,1,358365.0,True
+dashloot,358365,Latin,0,Simple hybrid,1,358365.0,True
+dashloot,358365,Latin,0,Improved hybrid,1,358365.0,True
+el zorby,359465,Latin,0,Exact,0,,True
+el zorby,359465,Latin,0,Raw fuzzy,624,359492.0,True
+el zorby,359465,Latin,0,Fuzzy,1,359465.0,True
+el zorby,359465,Latin,0,TFIDF,6,13680149.0,True
+el zorby,359465,Latin,0,E5,1,359465.0,True
+el zorby,359465,Latin,0,Fixed hybrid,2,13680149.0,True
+el zorby,359465,Latin,0,Fixed four features,1,359465.0,True
+el zorby,359465,Latin,0,Improved fuzzy,1,359465.0,True
+el zorby,359465,Latin,0,Simple hybrid,1,359465.0,True
+el zorby,359465,Latin,0,Improved hybrid,1,359465.0,True
+مركز ashmoon,360047,Mixed,0,Exact,0,,True
+مركز ashmoon,360047,Mixed,0,Raw fuzzy,1,360047.0,True
+مركز ashmoon,360047,Mixed,0,Fuzzy,1,360047.0,True
+مركز ashmoon,360047,Mixed,0,TFIDF,49,359901.0,True
+مركز ashmoon,360047,Mixed,0,E5,1,360047.0,True
+مركز ashmoon,360047,Mixed,0,Fixed hybrid,1,360047.0,True
+مركز ashmoon,360047,Mixed,0,Fixed four features,1,360047.0,True
+مركز ashmoon,360047,Mixed,0,Improved fuzzy,1,360047.0,True
+مركز ashmoon,360047,Mixed,0,Simple hybrid,1,360047.0,True
+مركز ashmoon,360047,Mixed,0,Improved hybrid,1,360047.0,True
+عزبة الساحل 1,415087,Arabic,0,Exact,0,,True
+عزبة الساحل 1,415087,Arabic,0,Raw fuzzy,6,415085.0,True
+عزبة الساحل 1,415087,Arabic,0,Fuzzy,2,415085.0,True
+عزبة الساحل 1,415087,Arabic,0,TFIDF,2,415085.0,True
+عزبة الساحل 1,415087,Arabic,0,E5,1,415087.0,True
+عزبة الساحل 1,415087,Arabic,0,Fixed hybrid,2,415085.0,True
+عزبة الساحل 1,415087,Arabic,0,Fixed four features,2,415085.0,True
+عزبة الساحل 1,415087,Arabic,0,Improved fuzzy,2,415085.0,True
+عزبة الساحل 1,415087,Arabic,0,Simple hybrid,1,415087.0,True
+عزبة الساحل 1,415087,Arabic,0,Improved hybrid,2,415085.0,True
+kom osheem,353852,Latin,0,Exact,0,,True
+kom osheem,353852,Latin,0,Raw fuzzy,1,353852.0,True
+kom osheem,353852,Latin,0,Fuzzy,1,353852.0,True
+kom osheem,353852,Latin,0,TFIDF,1,353852.0,True
+kom osheem,353852,Latin,0,E5,1,353852.0,True
+kom osheem,353852,Latin,0,Fixed hybrid,1,353852.0,True
+kom osheem,353852,Latin,0,Fixed four features,1,353852.0,True
+kom osheem,353852,Latin,0,Improved fuzzy,1,353852.0,True
+kom osheem,353852,Latin,0,Simple hybrid,1,353852.0,True
+kom osheem,353852,Latin,0,Improved hybrid,1,353852.0,True
+3ezbet el ta7oon,357374,Arabizi,0,Exact,0,,True
+3ezbet el ta7oon,357374,Arabizi,0,Raw fuzzy,24,347830.0,True
+3ezbet el ta7oon,357374,Arabizi,0,Fuzzy,1,357374.0,True
+3ezbet el ta7oon,357374,Arabizi,0,TFIDF,4,410737.0,True
+3ezbet el ta7oon,357374,Arabizi,0,E5,87,12153352.0,True
+3ezbet el ta7oon,357374,Arabizi,0,Fixed hybrid,2,410737.0,True
+3ezbet el ta7oon,357374,Arabizi,0,Fixed four features,1,357374.0,True
+3ezbet el ta7oon,357374,Arabizi,0,Improved fuzzy,1,357374.0,True
+3ezbet el ta7oon,357374,Arabizi,0,Simple hybrid,1,357374.0,True
+3ezbet el ta7oon,357374,Arabizi,0,Improved hybrid,1,357374.0,True
+zawyet hatem,346084,Latin,0,Exact,0,,True
+zawyet hatem,346084,Latin,0,Raw fuzzy,1,346084.0,True
+zawyet hatem,346084,Latin,0,Fuzzy,1,346084.0,True
+zawyet hatem,346084,Latin,0,TFIDF,1,346084.0,True
+zawyet hatem,346084,Latin,0,E5,1,346084.0,True
+zawyet hatem,346084,Latin,0,Fixed hybrid,1,346084.0,True
+zawyet hatem,346084,Latin,0,Fixed four features,1,346084.0,True
+zawyet hatem,346084,Latin,0,Improved fuzzy,1,346084.0,True
+zawyet hatem,346084,Latin,0,Simple hybrid,1,346084.0,True
+zawyet hatem,346084,Latin,0,Improved hybrid,1,346084.0,True
+maw2ef el 2ays,350578,Arabizi,0,Exact,0,,True
+maw2ef el 2ays,350578,Arabizi,0,Raw fuzzy,1,350578.0,True
+maw2ef el 2ays,350578,Arabizi,0,Fuzzy,1,350578.0,True
+maw2ef el 2ays,350578,Arabizi,0,TFIDF,18,357070.0,True
+maw2ef el 2ays,350578,Arabizi,0,E5,1621,415035.0,True
+maw2ef el 2ays,350578,Arabizi,0,Fixed hybrid,2,357070.0,True
+maw2ef el 2ays,350578,Arabizi,0,Fixed four features,1,350578.0,True
+maw2ef el 2ays,350578,Arabizi,0,Improved fuzzy,1,350578.0,True
+maw2ef el 2ays,350578,Arabizi,0,Simple hybrid,1,350578.0,True
+maw2ef el 2ays,350578,Arabizi,0,Improved hybrid,1,350578.0,True
+الضهيرر,361821,Arabic,0,Exact,0,,True
+الضهيرر,361821,Arabic,0,Raw fuzzy,1,361821.0,True
+الضهيرر,361821,Arabic,0,Fuzzy,1,361821.0,True
+الضهيرر,361821,Arabic,0,TFIDF,1,361821.0,True
+الضهيرر,361821,Arabic,0,E5,1,361821.0,True
+الضهيرر,361821,Arabic,0,Fixed hybrid,1,361821.0,True
+الضهيرر,361821,Arabic,0,Fixed four features,1,361821.0,True
+الضهيرر,361821,Arabic,0,Improved fuzzy,1,361821.0,True
+الضهيرر,361821,Arabic,0,Simple hybrid,1,361821.0,True
+الضهيرر,361821,Arabic,0,Improved hybrid,1,361821.0,True
+عزبة el 2asmeya,415654,Mixed,0,Exact,0,,True
+عزبة el 2asmeya,415654,Mixed,0,Raw fuzzy,55,12606682.0,True
+عزبة el 2asmeya,415654,Mixed,0,Fuzzy,305,12606682.0,True
+عزبة el 2asmeya,415654,Mixed,0,TFIDF,2538,12606682.0,True
+عزبة el 2asmeya,415654,Mixed,0,E5,3728,415090.0,True
+عزبة el 2asmeya,415654,Mixed,0,Fixed hybrid,38,12606682.0,True
+عزبة el 2asmeya,415654,Mixed,0,Fixed four features,8,12606682.0,True
+عزبة el 2asmeya,415654,Mixed,0,Improved fuzzy,2,8543582.0,True
+عزبة el 2asmeya,415654,Mixed,0,Simple hybrid,35,12606682.0,True
+عزبة el 2asmeya,415654,Mixed,0,Improved hybrid,2,8543582.0,True
+الجرنوسس,361016,Arabic,0,Exact,0,,True
+الجرنوسس,361016,Arabic,0,Raw fuzzy,1,361016.0,True
+الجرنوسس,361016,Arabic,0,Fuzzy,1,361016.0,True
+الجرنوسس,361016,Arabic,0,TFIDF,1,361016.0,True
+الجرنوسس,361016,Arabic,0,E5,1,361016.0,True
+الجرنوسس,361016,Arabic,0,Fixed hybrid,1,361016.0,True
+الجرنوسس,361016,Arabic,0,Fixed four features,1,361016.0,True
+الجرنوسس,361016,Arabic,0,Improved fuzzy,1,361016.0,True
+الجرنوسس,361016,Arabic,0,Simple hybrid,1,361016.0,True
+الجرنوسس,361016,Arabic,0,Improved hybrid,1,361016.0,True
+el asasif,361539,Latin,0,Exact,1,361539.0,True
+el asasif,361539,Latin,0,Raw fuzzy,1,361539.0,True
+el asasif,361539,Latin,0,Fuzzy,1,361539.0,True
+el asasif,361539,Latin,0,TFIDF,1,361539.0,True
+el asasif,361539,Latin,0,E5,1,361539.0,True
+el asasif,361539,Latin,0,Fixed hybrid,1,361539.0,True
+el asasif,361539,Latin,0,Fixed four features,1,361539.0,True
+el asasif,361539,Latin,0,Improved fuzzy,1,361539.0,True
+el asasif,361539,Latin,0,Simple hybrid,1,361539.0,True
+el asasif,361539,Latin,0,Improved hybrid,1,361539.0,True
+masaken el mohandeseen,7912455,Latin,0,Exact,0,,True
+masaken el mohandeseen,7912455,Latin,0,Raw fuzzy,1,7912455.0,True
+masaken el mohandeseen,7912455,Latin,0,Fuzzy,1,7912455.0,True
+masaken el mohandeseen,7912455,Latin,0,TFIDF,10,11054350.0,True
+masaken el mohandeseen,7912455,Latin,0,E5,4,8537744.0,True
+masaken el mohandeseen,7912455,Latin,0,Fixed hybrid,3,11054350.0,True
+masaken el mohandeseen,7912455,Latin,0,Fixed four features,2,8537744.0,True
+masaken el mohandeseen,7912455,Latin,0,Improved fuzzy,1,7912455.0,True
+masaken el mohandeseen,7912455,Latin,0,Simple hybrid,2,8537744.0,True
+masaken el mohandeseen,7912455,Latin,0,Improved hybrid,2,8537744.0,True
+3ezbet 3ein el 7ayah,416127,Arabizi,0,Exact,0,,False
+3ezbet 3ein el 7ayah,416127,Arabizi,0,Raw fuzzy,3,357510.0,False
+3ezbet 3ein el 7ayah,416127,Arabizi,0,Fuzzy,107,357636.0,False
+3ezbet 3ein el 7ayah,416127,Arabizi,0,TFIDF,818,357636.0,False
+3ezbet 3ein el 7ayah,416127,Arabizi,0,E5,483,10194133.0,False
+3ezbet 3ein el 7ayah,416127,Arabizi,0,Fixed hybrid,0,357636.0,False
+3ezbet 3ein el 7ayah,416127,Arabizi,0,Fixed four features,0,357636.0,False
+3ezbet 3ein el 7ayah,416127,Arabizi,0,Improved fuzzy,38,357636.0,False
+3ezbet 3ein el 7ayah,416127,Arabizi,0,Simple hybrid,0,357636.0,False
+3ezbet 3ein el 7ayah,416127,Arabizi,0,Improved hybrid,0,357636.0,False
+مركز ابوالمطامير,362880,Arabic,0,Exact,0,,True
+مركز ابوالمطامير,362880,Arabic,0,Raw fuzzy,1,362880.0,True
+مركز ابوالمطامير,362880,Arabic,0,Fuzzy,1,362880.0,True
+مركز ابوالمطامير,362880,Arabic,0,TFIDF,1,362880.0,True
+مركز ابوالمطامير,362880,Arabic,0,E5,1,362880.0,True
+مركز ابوالمطامير,362880,Arabic,0,Fixed hybrid,1,362880.0,True
+مركز ابوالمطامير,362880,Arabic,0,Fixed four features,1,362880.0,True
+مركز ابوالمطامير,362880,Arabic,0,Improved fuzzy,1,362880.0,True
+مركز ابوالمطامير,362880,Arabic,0,Simple hybrid,1,362880.0,True
+مركز ابوالمطامير,362880,Arabic,0,Improved hybrid,1,362880.0,True
+عزبه السيد حسين القصبي,8560703,Arabic,0,Exact,0,,True
+عزبه السيد حسين القصبي,8560703,Arabic,0,Raw fuzzy,1,8560703.0,True
+عزبه السيد حسين القصبي,8560703,Arabic,0,Fuzzy,1,8560703.0,True
+عزبه السيد حسين القصبي,8560703,Arabic,0,TFIDF,1,8560703.0,True
+عزبه السيد حسين القصبي,8560703,Arabic,0,E5,1,8560703.0,True
+عزبه السيد حسين القصبي,8560703,Arabic,0,Fixed hybrid,1,8560703.0,True
+عزبه السيد حسين القصبي,8560703,Arabic,0,Fixed four features,1,8560703.0,True
+عزبه السيد حسين القصبي,8560703,Arabic,0,Improved fuzzy,1,8560703.0,True
+عزبه السيد حسين القصبي,8560703,Arabic,0,Simple hybrid,1,8560703.0,True
+عزبه السيد حسين القصبي,8560703,Arabic,0,Improved hybrid,1,8560703.0,True
+gamsa,421253,Latin,0,Exact,0,,True
+gamsa,421253,Latin,0,Raw fuzzy,13,355198.0,True
+gamsa,421253,Latin,0,Fuzzy,16,355344.0,True
+gamsa,421253,Latin,0,TFIDF,161,355198.0,True
+gamsa,421253,Latin,0,E5,7,355344.0,True
+gamsa,421253,Latin,0,Fixed hybrid,14,355198.0,True
+gamsa,421253,Latin,0,Fixed four features,13,355344.0,True
+gamsa,421253,Latin,0,Improved fuzzy,22,355344.0,True
+gamsa,421253,Latin,0,Simple hybrid,7,355344.0,True
+gamsa,421253,Latin,0,Improved hybrid,9,355344.0,True
+عزبة اصلاح 6,12044150,Arabic,0,Exact,0,,True
+عزبة اصلاح 6,12044150,Arabic,0,Raw fuzzy,90,416302.0,True
+عزبة اصلاح 6,12044150,Arabic,0,Fuzzy,2,416302.0,True
+عزبة اصلاح 6,12044150,Arabic,0,TFIDF,1,12044150.0,True
+عزبة اصلاح 6,12044150,Arabic,0,E5,1,12044150.0,True
+عزبة اصلاح 6,12044150,Arabic,0,Fixed hybrid,1,12044150.0,True
+عزبة اصلاح 6,12044150,Arabic,0,Fixed four features,1,12044150.0,True
+عزبة اصلاح 6,12044150,Arabic,0,Improved fuzzy,2,416302.0,True
+عزبة اصلاح 6,12044150,Arabic,0,Simple hybrid,1,12044150.0,True
+عزبة اصلاح 6,12044150,Arabic,0,Improved hybrid,1,12044150.0,True
+nag3 a7mad sa3eed,445271,Arabizi,0,Exact,0,,True
+nag3 a7mad sa3eed,445271,Arabizi,0,Raw fuzzy,28,351434.0,True
+nag3 a7mad sa3eed,445271,Arabizi,0,Fuzzy,2,351680.0,True
+nag3 a7mad sa3eed,445271,Arabizi,0,TFIDF,7,7915409.0,True
+nag3 a7mad sa3eed,445271,Arabizi,0,E5,206,8361299.0,True
+nag3 a7mad sa3eed,445271,Arabizi,0,Fixed hybrid,1,445271.0,True
+nag3 a7mad sa3eed,445271,Arabizi,0,Fixed four features,1,445271.0,True
+nag3 a7mad sa3eed,445271,Arabizi,0,Improved fuzzy,1,445271.0,True
+nag3 a7mad sa3eed,445271,Arabizi,0,Simple hybrid,1,445271.0,True
+nag3 a7mad sa3eed,445271,Arabizi,0,Improved hybrid,1,445271.0,True
+عزبه الدكتور محمد شرف,12014808,Arabic,0,Exact,0,,True
+عزبه الدكتور محمد شرف,12014808,Arabic,0,Raw fuzzy,1,12014808.0,True
+عزبه الدكتور محمد شرف,12014808,Arabic,0,Fuzzy,1,12014808.0,True
+عزبه الدكتور محمد شرف,12014808,Arabic,0,TFIDF,1,12014808.0,True
+عزبه الدكتور محمد شرف,12014808,Arabic,0,E5,1,12014808.0,True
+عزبه الدكتور محمد شرف,12014808,Arabic,0,Fixed hybrid,1,12014808.0,True
+عزبه الدكتور محمد شرف,12014808,Arabic,0,Fixed four features,1,12014808.0,True
+عزبه الدكتور محمد شرف,12014808,Arabic,0,Improved fuzzy,1,12014808.0,True
+عزبه الدكتور محمد شرف,12014808,Arabic,0,Simple hybrid,1,12014808.0,True
+عزبه الدكتور محمد شرف,12014808,Arabic,0,Improved hybrid,1,12014808.0,True
+sakan ebrahim sanad,349810,Latin,0,Exact,0,,True
+sakan ebrahim sanad,349810,Latin,0,Raw fuzzy,1,349810.0,True
+sakan ebrahim sanad,349810,Latin,0,Fuzzy,1,349810.0,True
+sakan ebrahim sanad,349810,Latin,0,TFIDF,1,349810.0,True
+sakan ebrahim sanad,349810,Latin,0,E5,1,349810.0,True
+sakan ebrahim sanad,349810,Latin,0,Fixed hybrid,1,349810.0,True
+sakan ebrahim sanad,349810,Latin,0,Fixed four features,1,349810.0,True
+sakan ebrahim sanad,349810,Latin,0,Improved fuzzy,1,349810.0,True
+sakan ebrahim sanad,349810,Latin,0,Simple hybrid,1,349810.0,True
+sakan ebrahim sanad,349810,Latin,0,Improved hybrid,1,349810.0,True
+nazlet el hager,351208,Latin,0,Exact,0,,True
+nazlet el hager,351208,Latin,0,Raw fuzzy,1,351208.0,True
+nazlet el hager,351208,Latin,0,Fuzzy,1,351208.0,True
+nazlet el hager,351208,Latin,0,TFIDF,1,351208.0,True
+nazlet el hager,351208,Latin,0,E5,1,351208.0,True
+nazlet el hager,351208,Latin,0,Fixed hybrid,1,351208.0,True
+nazlet el hager,351208,Latin,0,Fixed four features,1,351208.0,True
+nazlet el hager,351208,Latin,0,Improved fuzzy,1,351208.0,True
+nazlet el hager,351208,Latin,0,Simple hybrid,1,351208.0,True
+nazlet el hager,351208,Latin,0,Improved hybrid,1,351208.0,True
+ezbet el bahr,8560867,Latin,0,Exact,0,,False
+ezbet el bahr,8560867,Latin,0,Raw fuzzy,4,355397.0,False
+ezbet el bahr,8560867,Latin,0,Fuzzy,93,357528.0,False
+ezbet el bahr,8560867,Latin,0,TFIDF,31,357533.0,False
+ezbet el bahr,8560867,Latin,0,E5,57,357592.0,False
+ezbet el bahr,8560867,Latin,0,Fixed hybrid,0,357533.0,False
+ezbet el bahr,8560867,Latin,0,Fixed four features,0,357528.0,False
+ezbet el bahr,8560867,Latin,0,Improved fuzzy,93,357528.0,False
+ezbet el bahr,8560867,Latin,0,Simple hybrid,0,357533.0,False
+ezbet el bahr,8560867,Latin,0,Improved hybrid,0,357528.0,False
+كوم el a2ra3,355791,Mixed,0,Exact,0,,True
+كوم el a2ra3,355791,Mixed,0,Raw fuzzy,859,350170.0,True
+كوم el a2ra3,355791,Mixed,0,Fuzzy,413,350762.0,True
+كوم el a2ra3,355791,Mixed,0,TFIDF,34,355336.0,True
+كوم el a2ra3,355791,Mixed,0,E5,2,415092.0,True
+كوم el a2ra3,355791,Mixed,0,Fixed hybrid,7,353888.0,True
+كوم el a2ra3,355791,Mixed,0,Fixed four features,3,353889.0,True
+كوم el a2ra3,355791,Mixed,0,Improved fuzzy,2,353889.0,True
+كوم el a2ra3,355791,Mixed,0,Simple hybrid,5,353889.0,True
+كوم el a2ra3,355791,Mixed,0,Improved hybrid,2,353889.0,True
+3ezbet adam,12043956,Arabizi,0,Exact,0,,True
+3ezbet adam,12043956,Arabizi,0,Raw fuzzy,17,357282.0,True
+3ezbet adam,12043956,Arabizi,0,Fuzzy,21,357282.0,True
+3ezbet adam,12043956,Arabizi,0,TFIDF,1,12043956.0,True
+3ezbet adam,12043956,Arabizi,0,E5,1,12043956.0,True
+3ezbet adam,12043956,Arabizi,0,Fixed hybrid,1,12043956.0,True
+3ezbet adam,12043956,Arabizi,0,Fixed four features,1,12043956.0,True
+3ezbet adam,12043956,Arabizi,0,Improved fuzzy,21,357282.0,True
+3ezbet adam,12043956,Arabizi,0,Simple hybrid,1,12043956.0,True
+3ezbet adam,12043956,Arabizi,0,Improved hybrid,6,357611.0,True
+بيت الخريبي,358907,Arabic,0,Exact,1,358907.0,True
+بيت الخريبي,358907,Arabic,0,Raw fuzzy,1,358907.0,True
+بيت الخريبي,358907,Arabic,0,Fuzzy,1,358907.0,True
+بيت الخريبي,358907,Arabic,0,TFIDF,1,358907.0,True
+بيت الخريبي,358907,Arabic,0,E5,1,358907.0,True
+بيت الخريبي,358907,Arabic,0,Fixed hybrid,1,358907.0,True
+بيت الخريبي,358907,Arabic,0,Fixed four features,1,358907.0,True
+بيت الخريبي,358907,Arabic,0,Improved fuzzy,1,358907.0,True
+بيت الخريبي,358907,Arabic,0,Simple hybrid,1,358907.0,True
+بيت الخريبي,358907,Arabic,0,Improved hybrid,1,358907.0,True
+nag3 el 2ot3an,434133,Arabizi,0,Exact,0,,True
+nag3 el 2ot3an,434133,Arabizi,0,Raw fuzzy,59,351453.0,True
+nag3 el 2ot3an,434133,Arabizi,0,Fuzzy,79,351510.0,True
+nag3 el 2ot3an,434133,Arabizi,0,TFIDF,3230,351608.0,True
+nag3 el 2ot3an,434133,Arabizi,0,E5,649,8361299.0,True
+nag3 el 2ot3an,434133,Arabizi,0,Fixed hybrid,43,351475.0,True
+nag3 el 2ot3an,434133,Arabizi,0,Fixed four features,40,351510.0,True
+nag3 el 2ot3an,434133,Arabizi,0,Improved fuzzy,16,351654.0,True
+nag3 el 2ot3an,434133,Arabizi,0,Simple hybrid,42,351657.0,True
+nag3 el 2ot3an,434133,Arabizi,0,Improved hybrid,16,351654.0,True
+عزبة 20 المقطم,12044153,Arabic,0,Exact,0,,True
+عزبة 20 المقطم,12044153,Arabic,0,Raw fuzzy,2,11547530.0,True
+عزبة 20 المقطم,12044153,Arabic,0,Fuzzy,2,11547530.0,True
+عزبة 20 المقطم,12044153,Arabic,0,TFIDF,3,11547530.0,True
+عزبة 20 المقطم,12044153,Arabic,0,E5,1,12044153.0,True
+عزبة 20 المقطم,12044153,Arabic,0,Fixed hybrid,2,11547530.0,True
+عزبة 20 المقطم,12044153,Arabic,0,Fixed four features,2,11547530.0,True
+عزبة 20 المقطم,12044153,Arabic,0,Improved fuzzy,2,11547530.0,True
+عزبة 20 المقطم,12044153,Arabic,0,Simple hybrid,2,11547530.0,True
+عزبة 20 المقطم,12044153,Arabic,0,Improved hybrid,2,11547530.0,True
+3ezbet el tarafaya,357372,Arabizi,0,Exact,0,,True
+3ezbet el tarafaya,357372,Arabizi,0,Raw fuzzy,1,357372.0,True
+3ezbet el tarafaya,357372,Arabizi,0,Fuzzy,1,357372.0,True
+3ezbet el tarafaya,357372,Arabizi,0,TFIDF,1,357372.0,True
+3ezbet el tarafaya,357372,Arabizi,0,E5,9,357508.0,True
+3ezbet el tarafaya,357372,Arabizi,0,Fixed hybrid,1,357372.0,True
+3ezbet el tarafaya,357372,Arabizi,0,Fixed four features,1,357372.0,True
+3ezbet el tarafaya,357372,Arabizi,0,Improved fuzzy,1,357372.0,True
+3ezbet el tarafaya,357372,Arabizi,0,Simple hybrid,1,357372.0,True
+3ezbet el tarafaya,357372,Arabizi,0,Improved hybrid,1,357372.0,True
+ساروه,419787,Arabic,0,Exact,0,,True
+ساروه,419787,Arabic,0,Raw fuzzy,21,349563.0,True
+ساروه,419787,Arabic,0,Fuzzy,1,419787.0,True
+ساروه,419787,Arabic,0,TFIDF,1,419787.0,True
+ساروه,419787,Arabic,0,E5,1,419787.0,True
+ساروه,419787,Arabic,0,Fixed hybrid,1,419787.0,True
+ساروه,419787,Arabic,0,Fixed four features,1,419787.0,True
+ساروه,419787,Arabic,0,Improved fuzzy,4,349585.0,True
+ساروه,419787,Arabic,0,Simple hybrid,1,419787.0,True
+ساروه,419787,Arabic,0,Improved hybrid,1,419787.0,True
+kafr kella el bab,354211,Latin,0,Exact,0,,True
+kafr kella el bab,354211,Latin,0,Raw fuzzy,1,354211.0,True
+kafr kella el bab,354211,Latin,0,Fuzzy,1,354211.0,True
+kafr kella el bab,354211,Latin,0,TFIDF,1,354211.0,True
+kafr kella el bab,354211,Latin,0,E5,1,354211.0,True
+kafr kella el bab,354211,Latin,0,Fixed hybrid,1,354211.0,True
+kafr kella el bab,354211,Latin,0,Fixed four features,1,354211.0,True
+kafr kella el bab,354211,Latin,0,Improved fuzzy,1,354211.0,True
+kafr kella el bab,354211,Latin,0,Simple hybrid,1,354211.0,True
+kafr kella el bab,354211,Latin,0,Improved hybrid,1,354211.0,True
+awlad khalaa,359615,Latin,0,Exact,0,,True
+awlad khalaa,359615,Latin,0,Raw fuzzy,1,359615.0,True
+awlad khalaa,359615,Latin,0,Fuzzy,1,359615.0,True
+awlad khalaa,359615,Latin,0,TFIDF,1,359615.0,True
+awlad khalaa,359615,Latin,0,E5,1,359615.0,True
+awlad khalaa,359615,Latin,0,Fixed hybrid,1,359615.0,True
+awlad khalaa,359615,Latin,0,Fixed four features,1,359615.0,True
+awlad khalaa,359615,Latin,0,Improved fuzzy,1,359615.0,True
+awlad khalaa,359615,Latin,0,Simple hybrid,1,359615.0,True
+awlad khalaa,359615,Latin,0,Improved hybrid,1,359615.0,True
+ezbet shalaby,8715669,Latin,0,Exact,0,,True
+ezbet shalaby,8715669,Latin,0,Raw fuzzy,1,8715669.0,True
+ezbet shalaby,8715669,Latin,0,Fuzzy,7,357331.0,True
+ezbet shalaby,8715669,Latin,0,TFIDF,6,360615.0,True
+ezbet shalaby,8715669,Latin,0,E5,9,358816.0,True
+ezbet shalaby,8715669,Latin,0,Fixed hybrid,3,360615.0,True
+ezbet shalaby,8715669,Latin,0,Fixed four features,3,360615.0,True
+ezbet shalaby,8715669,Latin,0,Improved fuzzy,7,357331.0,True
+ezbet shalaby,8715669,Latin,0,Simple hybrid,4,360615.0,True
+ezbet shalaby,8715669,Latin,0,Improved hybrid,6,360615.0,True
+بلطييم,359304,Arabic,0,Exact,0,,True
+بلطييم,359304,Arabic,0,Raw fuzzy,1,359304.0,True
+بلطييم,359304,Arabic,0,Fuzzy,1,359304.0,True
+بلطييم,359304,Arabic,0,TFIDF,1,359304.0,True
+بلطييم,359304,Arabic,0,E5,1,359304.0,True
+بلطييم,359304,Arabic,0,Fixed hybrid,1,359304.0,True
+بلطييم,359304,Arabic,0,Fixed four features,1,359304.0,True
+بلطييم,359304,Arabic,0,Improved fuzzy,1,359304.0,True
+بلطييم,359304,Arabic,0,Simple hybrid,1,359304.0,True
+بلطييم,359304,Arabic,0,Improved hybrid,1,359304.0,True
+3ezbet abo soda,8069034,Arabizi,0,Exact,0,,False
+3ezbet abo soda,8069034,Arabizi,0,Raw fuzzy,559,420741.0,False
+3ezbet abo soda,8069034,Arabizi,0,Fuzzy,86,357164.0,False
+3ezbet abo soda,8069034,Arabizi,0,TFIDF,988,421282.0,False
+3ezbet abo soda,8069034,Arabizi,0,E5,100,345957.0,False
+3ezbet abo soda,8069034,Arabizi,0,Fixed hybrid,0,421282.0,False
+3ezbet abo soda,8069034,Arabizi,0,Fixed four features,0,357164.0,False
+3ezbet abo soda,8069034,Arabizi,0,Improved fuzzy,51,357164.0,False
+3ezbet abo soda,8069034,Arabizi,0,Simple hybrid,0,355568.0,False
+3ezbet abo soda,8069034,Arabizi,0,Improved hybrid,0,357164.0,False
+ezbet saad el rouby,434360,Latin,0,Exact,0,,False
+ezbet saad el rouby,434360,Latin,0,Raw fuzzy,152,8560488.0,False
+ezbet saad el rouby,434360,Latin,0,Fuzzy,52,355568.0,False
+ezbet saad el rouby,434360,Latin,0,TFIDF,1068,350174.0,False
+ezbet saad el rouby,434360,Latin,0,E5,1289,357417.0,False
+ezbet saad el rouby,434360,Latin,0,Fixed hybrid,0,352934.0,False
+ezbet saad el rouby,434360,Latin,0,Fixed four features,0,352934.0,False
+ezbet saad el rouby,434360,Latin,0,Improved fuzzy,52,355568.0,False
+ezbet saad el rouby,434360,Latin,0,Simple hybrid,0,352934.0,False
+ezbet saad el rouby,434360,Latin,0,Improved hybrid,0,355568.0,False
+3ezbet 7asan el ebrashy,416061,Arabizi,0,Exact,0,,True
+3ezbet 7asan el ebrashy,416061,Arabizi,0,Raw fuzzy,1,416061.0,True
+3ezbet 7asan el ebrashy,416061,Arabizi,0,Fuzzy,5,357634.0,True
+3ezbet 7asan el ebrashy,416061,Arabizi,0,TFIDF,11,359118.0,True
+3ezbet 7asan el ebrashy,416061,Arabizi,0,E5,233,10194132.0,True
+3ezbet 7asan el ebrashy,416061,Arabizi,0,Fixed hybrid,4,357634.0,True
+3ezbet 7asan el ebrashy,416061,Arabizi,0,Fixed four features,4,357634.0,True
+3ezbet 7asan el ebrashy,416061,Arabizi,0,Improved fuzzy,3,357634.0,True
+3ezbet 7asan el ebrashy,416061,Arabizi,0,Simple hybrid,4,357634.0,True
+3ezbet 7asan el ebrashy,416061,Arabizi,0,Improved hybrid,3,357634.0,True
+عزبه الابكر,7779471,Arabic,0,Exact,0,,True
+عزبه الابكر,7779471,Arabic,0,Raw fuzzy,2,421103.0,True
+عزبه الابكر,7779471,Arabic,0,Fuzzy,1,7779471.0,True
+عزبه الابكر,7779471,Arabic,0,TFIDF,1,7779471.0,True
+عزبه الابكر,7779471,Arabic,0,E5,1,7779471.0,True
+عزبه الابكر,7779471,Arabic,0,Fixed hybrid,1,7779471.0,True
+عزبه الابكر,7779471,Arabic,0,Fixed four features,1,7779471.0,True
+عزبه الابكر,7779471,Arabic,0,Improved fuzzy,1,7779471.0,True
+عزبه الابكر,7779471,Arabic,0,Simple hybrid,1,7779471.0,True
+عزبه الابكر,7779471,Arabic,0,Improved hybrid,1,7779471.0,True
+dawar 3abd el 3aty abo 3agoz,358337,Arabizi,0,Exact,0,,True
+dawar 3abd el 3aty abo 3agoz,358337,Arabizi,0,Raw fuzzy,1,358337.0,True
+dawar 3abd el 3aty abo 3agoz,358337,Arabizi,0,Fuzzy,1,358337.0,True
+dawar 3abd el 3aty abo 3agoz,358337,Arabizi,0,TFIDF,17,361294.0,True
+dawar 3abd el 3aty abo 3agoz,358337,Arabizi,0,E5,36,11547619.0,True
+dawar 3abd el 3aty abo 3agoz,358337,Arabizi,0,Fixed hybrid,1,358337.0,True
+dawar 3abd el 3aty abo 3agoz,358337,Arabizi,0,Fixed four features,1,358337.0,True
+dawar 3abd el 3aty abo 3agoz,358337,Arabizi,0,Improved fuzzy,1,358337.0,True
+dawar 3abd el 3aty abo 3agoz,358337,Arabizi,0,Simple hybrid,1,358337.0,True
+dawar 3abd el 3aty abo 3agoz,358337,Arabizi,0,Improved hybrid,1,358337.0,True
+ezbet el deeb,8716054,Latin,0,Exact,0,,False
+ezbet el deeb,8716054,Latin,0,Raw fuzzy,7,357441.0,False
+ezbet el deeb,8716054,Latin,0,Fuzzy,307,357528.0,False
+ezbet el deeb,8716054,Latin,0,TFIDF,2710,357516.0,False
+ezbet el deeb,8716054,Latin,0,E5,1191,410739.0,False
+ezbet el deeb,8716054,Latin,0,Fixed hybrid,0,357556.0,False
+ezbet el deeb,8716054,Latin,0,Fixed four features,0,357556.0,False
+ezbet el deeb,8716054,Latin,0,Improved fuzzy,307,357528.0,False
+ezbet el deeb,8716054,Latin,0,Simple hybrid,0,357556.0,False
+ezbet el deeb,8716054,Latin,0,Improved hybrid,0,357556.0,False
+عزبة 3o2ab youssef,12000819,Mixed,0,Exact,0,,True
+عزبة 3o2ab youssef,12000819,Mixed,0,Raw fuzzy,69,354013.0,True
+عزبة 3o2ab youssef,12000819,Mixed,0,Fuzzy,7,354013.0,True
+عزبة 3o2ab youssef,12000819,Mixed,0,TFIDF,16,10337285.0,True
+عزبة 3o2ab youssef,12000819,Mixed,0,E5,38,433209.0,True
+عزبة 3o2ab youssef,12000819,Mixed,0,Fixed hybrid,8,10337285.0,True
+عزبة 3o2ab youssef,12000819,Mixed,0,Fixed four features,3,354013.0,True
+عزبة 3o2ab youssef,12000819,Mixed,0,Improved fuzzy,2,415726.0,True
+عزبة 3o2ab youssef,12000819,Mixed,0,Simple hybrid,8,10337285.0,True
+عزبة 3o2ab youssef,12000819,Mixed,0,Improved hybrid,1,12000819.0,True
+قريه ثمانيه سته,8361292,Arabic,0,Exact,0,,True
+قريه ثمانيه سته,8361292,Arabic,0,Raw fuzzy,1,8361292.0,True
+قريه ثمانيه سته,8361292,Arabic,0,Fuzzy,1,8361292.0,True
+قريه ثمانيه سته,8361292,Arabic,0,TFIDF,4,8361060.0,True
+قريه ثمانيه سته,8361292,Arabic,0,E5,1,8361292.0,True
+قريه ثمانيه سته,8361292,Arabic,0,Fixed hybrid,1,8361292.0,True
+قريه ثمانيه سته,8361292,Arabic,0,Fixed four features,1,8361292.0,True
+قريه ثمانيه سته,8361292,Arabic,0,Improved fuzzy,1,8361292.0,True
+قريه ثمانيه سته,8361292,Arabic,0,Simple hybrid,1,8361292.0,True
+قريه ثمانيه سته,8361292,Arabic,0,Improved hybrid,1,8361292.0,True
+عزبه الدواده,434856,Arabic,0,Exact,0,,True
+عزبه الدواده,434856,Arabic,0,Raw fuzzy,1,434856.0,True
+عزبه الدواده,434856,Arabic,0,Fuzzy,1,434856.0,True
+عزبه الدواده,434856,Arabic,0,TFIDF,1,434856.0,True
+عزبه الدواده,434856,Arabic,0,E5,1,434856.0,True
+عزبه الدواده,434856,Arabic,0,Fixed hybrid,1,434856.0,True
+عزبه الدواده,434856,Arabic,0,Fixed four features,1,434856.0,True
+عزبه الدواده,434856,Arabic,0,Improved fuzzy,1,434856.0,True
+عزبه الدواده,434856,Arabic,0,Simple hybrid,1,434856.0,True
+عزبه الدواده,434856,Arabic,0,Improved hybrid,1,434856.0,True
+bany ghaleb,359256,Latin,0,Exact,0,,True
+bany ghaleb,359256,Latin,0,Raw fuzzy,1,359256.0,True
+bany ghaleb,359256,Latin,0,Fuzzy,1,359256.0,True
+bany ghaleb,359256,Latin,0,TFIDF,1,359256.0,True
+bany ghaleb,359256,Latin,0,E5,1,359256.0,True
+bany ghaleb,359256,Latin,0,Fixed hybrid,1,359256.0,True
+bany ghaleb,359256,Latin,0,Fixed four features,1,359256.0,True
+bany ghaleb,359256,Latin,0,Improved fuzzy,1,359256.0,True
+bany ghaleb,359256,Latin,0,Simple hybrid,1,359256.0,True
+bany ghaleb,359256,Latin,0,Improved hybrid,1,359256.0,True
+النطافف,360346,Arabic,0,Exact,0,,True
+النطافف,360346,Arabic,0,Raw fuzzy,1,360346.0,True
+النطافف,360346,Arabic,0,Fuzzy,1,360346.0,True
+النطافف,360346,Arabic,0,TFIDF,1,360346.0,True
+النطافف,360346,Arabic,0,E5,1,360346.0,True
+النطافف,360346,Arabic,0,Fixed hybrid,1,360346.0,True
+النطافف,360346,Arabic,0,Fixed four features,1,360346.0,True
+النطافف,360346,Arabic,0,Improved fuzzy,1,360346.0,True
+النطافف,360346,Arabic,0,Simple hybrid,1,360346.0,True
+النطافف,360346,Arabic,0,Improved hybrid,1,360346.0,True
+3ezbet khaled mar3y,357278,Arabizi,0,Exact,0,,True
+3ezbet khaled mar3y,357278,Arabizi,0,Raw fuzzy,2,8543562.0,True
+3ezbet khaled mar3y,357278,Arabizi,0,Fuzzy,1,357278.0,True
+3ezbet khaled mar3y,357278,Arabizi,0,TFIDF,2,355568.0,True
+3ezbet khaled mar3y,357278,Arabizi,0,E5,22,11547619.0,True
+3ezbet khaled mar3y,357278,Arabizi,0,Fixed hybrid,1,357278.0,True
+3ezbet khaled mar3y,357278,Arabizi,0,Fixed four features,1,357278.0,True
+3ezbet khaled mar3y,357278,Arabizi,0,Improved fuzzy,1,357278.0,True
+3ezbet khaled mar3y,357278,Arabizi,0,Simple hybrid,1,357278.0,True
+3ezbet khaled mar3y,357278,Arabizi,0,Improved hybrid,1,357278.0,True
+عزبة ابو اسماعيلل,420749,Arabic,0,Exact,0,,True
+عزبة ابو اسماعيلل,420749,Arabic,0,Raw fuzzy,1,420749.0,True
+عزبة ابو اسماعيلل,420749,Arabic,0,Fuzzy,1,420749.0,True
+عزبة ابو اسماعيلل,420749,Arabic,0,TFIDF,1,420749.0,True
+عزبة ابو اسماعيلل,420749,Arabic,0,E5,1,420749.0,True
+عزبة ابو اسماعيلل,420749,Arabic,0,Fixed hybrid,1,420749.0,True
+عزبة ابو اسماعيلل,420749,Arabic,0,Fixed four features,1,420749.0,True
+عزبة ابو اسماعيلل,420749,Arabic,0,Improved fuzzy,1,420749.0,True
+عزبة ابو اسماعيلل,420749,Arabic,0,Simple hybrid,1,420749.0,True
+عزبة ابو اسماعيلل,420749,Arabic,0,Improved hybrid,1,420749.0,True
+عزبة el geish,434413,Mixed,0,Exact,0,,False
+عزبة el geish,434413,Mixed,0,Raw fuzzy,1873,351622.0,False
+عزبة el geish,434413,Mixed,0,Fuzzy,2363,353227.0,False
+عزبة el geish,434413,Mixed,0,TFIDF,582,351642.0,False
+عزبة el geish,434413,Mixed,0,E5,131,355378.0,False
+عزبة el geish,434413,Mixed,0,Fixed hybrid,0,354622.0,False
+عزبة el geish,434413,Mixed,0,Fixed four features,0,355378.0,False
+عزبة el geish,434413,Mixed,0,Improved fuzzy,183,415026.0,False
+عزبة el geish,434413,Mixed,0,Simple hybrid,0,359499.0,False
+عزبة el geish,434413,Mixed,0,Improved hybrid,0,415026.0,False
+الاخيوه,357880,Arabic,0,Exact,0,,True
+الاخيوه,357880,Arabic,0,Raw fuzzy,1,357880.0,True
+الاخيوه,357880,Arabic,0,Fuzzy,1,357880.0,True
+الاخيوه,357880,Arabic,0,TFIDF,1,357880.0,True
+الاخيوه,357880,Arabic,0,E5,1,357880.0,True
+الاخيوه,357880,Arabic,0,Fixed hybrid,1,357880.0,True
+الاخيوه,357880,Arabic,0,Fixed four features,1,357880.0,True
+الاخيوه,357880,Arabic,0,Improved fuzzy,1,357880.0,True
+الاخيوه,357880,Arabic,0,Simple hybrid,1,357880.0,True
+الاخيوه,357880,Arabic,0,Improved hybrid,1,357880.0,True
+kafr salama ebrahim,354117,Latin,0,Exact,0,,True
+kafr salama ebrahim,354117,Latin,0,Raw fuzzy,1,354117.0,True
+kafr salama ebrahim,354117,Latin,0,Fuzzy,1,354117.0,True
+kafr salama ebrahim,354117,Latin,0,TFIDF,1,354117.0,True
+kafr salama ebrahim,354117,Latin,0,E5,1,354117.0,True
+kafr salama ebrahim,354117,Latin,0,Fixed hybrid,1,354117.0,True
+kafr salama ebrahim,354117,Latin,0,Fixed four features,1,354117.0,True
+kafr salama ebrahim,354117,Latin,0,Improved fuzzy,1,354117.0,True
+kafr salama ebrahim,354117,Latin,0,Simple hybrid,1,354117.0,True
+kafr salama ebrahim,354117,Latin,0,Improved hybrid,1,354117.0,True
+nazlet 3arab gohayna,351179,Arabizi,0,Exact,0,,True
+nazlet 3arab gohayna,351179,Arabizi,0,Raw fuzzy,1,351179.0,True
+nazlet 3arab gohayna,351179,Arabizi,0,Fuzzy,1,351179.0,True
+nazlet 3arab gohayna,351179,Arabizi,0,TFIDF,2,354981.0,True
+nazlet 3arab gohayna,351179,Arabizi,0,E5,18,8361299.0,True
+nazlet 3arab gohayna,351179,Arabizi,0,Fixed hybrid,1,351179.0,True
+nazlet 3arab gohayna,351179,Arabizi,0,Fixed four features,1,351179.0,True
+nazlet 3arab gohayna,351179,Arabizi,0,Improved fuzzy,1,351179.0,True
+nazlet 3arab gohayna,351179,Arabizi,0,Simple hybrid,1,351179.0,True
+nazlet 3arab gohayna,351179,Arabizi,0,Improved hybrid,1,351179.0,True
+عزبه السيد خليل مطاوع,12037993,Arabic,0,Exact,0,,True
+عزبه السيد خليل مطاوع,12037993,Arabic,0,Raw fuzzy,1,12037993.0,True
+عزبه السيد خليل مطاوع,12037993,Arabic,0,Fuzzy,1,12037993.0,True
+عزبه السيد خليل مطاوع,12037993,Arabic,0,TFIDF,1,12037993.0,True
+عزبه السيد خليل مطاوع,12037993,Arabic,0,E5,1,12037993.0,True
+عزبه السيد خليل مطاوع,12037993,Arabic,0,Fixed hybrid,1,12037993.0,True
+عزبه السيد خليل مطاوع,12037993,Arabic,0,Fixed four features,1,12037993.0,True
+عزبه السيد خليل مطاوع,12037993,Arabic,0,Improved fuzzy,1,12037993.0,True
+عزبه السيد خليل مطاوع,12037993,Arabic,0,Simple hybrid,1,12037993.0,True
+عزبه السيد خليل مطاوع,12037993,Arabic,0,Improved hybrid,1,12037993.0,True
+3ezbet tell,357087,Arabizi,0,Exact,0,,True
+3ezbet tell,357087,Arabizi,0,Raw fuzzy,1,357087.0,True
+3ezbet tell,357087,Arabizi,0,Fuzzy,1,357087.0,True
+3ezbet tell,357087,Arabizi,0,TFIDF,1,357087.0,True
+3ezbet tell,357087,Arabizi,0,E5,1,357087.0,True
+3ezbet tell,357087,Arabizi,0,Fixed hybrid,1,357087.0,True
+3ezbet tell,357087,Arabizi,0,Fixed four features,1,357087.0,True
+3ezbet tell,357087,Arabizi,0,Improved fuzzy,1,357087.0,True
+3ezbet tell,357087,Arabizi,0,Simple hybrid,1,357087.0,True
+3ezbet tell,357087,Arabizi,0,Improved hybrid,1,357087.0,True
+عزبة خورشيد el 2ebliya,414866,Mixed,0,Exact,0,,True
+عزبة خورشيد el 2ebliya,414866,Mixed,0,Raw fuzzy,5,415669.0,True
+عزبة خورشيد el 2ebliya,414866,Mixed,0,Fuzzy,5,415669.0,True
+عزبة خورشيد el 2ebliya,414866,Mixed,0,TFIDF,5,415669.0,True
+عزبة خورشيد el 2ebliya,414866,Mixed,0,E5,12,419665.0,True
+عزبة خورشيد el 2ebliya,414866,Mixed,0,Fixed hybrid,5,415669.0,True
+عزبة خورشيد el 2ebliya,414866,Mixed,0,Fixed four features,5,415669.0,True
+عزبة خورشيد el 2ebliya,414866,Mixed,0,Improved fuzzy,1,414866.0,True
+عزبة خورشيد el 2ebliya,414866,Mixed,0,Simple hybrid,5,415669.0,True
+عزبة خورشيد el 2ebliya,414866,Mixed,0,Improved hybrid,1,414866.0,True
+سمانن,349687,Arabic,0,Exact,0,,True
+سمانن,349687,Arabic,0,Raw fuzzy,1,349687.0,True
+سمانن,349687,Arabic,0,Fuzzy,1,349687.0,True
+سمانن,349687,Arabic,0,TFIDF,1,349687.0,True
+سمانن,349687,Arabic,0,E5,1,349687.0,True
+سمانن,349687,Arabic,0,Fixed hybrid,1,349687.0,True
+سمانن,349687,Arabic,0,Fixed four features,1,349687.0,True
+سمانن,349687,Arabic,0,Improved fuzzy,1,349687.0,True
+سمانن,349687,Arabic,0,Simple hybrid,1,349687.0,True
+سمانن,349687,Arabic,0,Improved hybrid,1,349687.0,True
+3ezbet el fala7wa,11545791,Arabizi,0,Exact,0,,False
+3ezbet el fala7wa,11545791,Arabizi,0,Raw fuzzy,25,355397.0,False
+3ezbet el fala7wa,11545791,Arabizi,0,Fuzzy,116,355372.0,False
+3ezbet el fala7wa,11545791,Arabizi,0,TFIDF,24,357513.0,False
+3ezbet el fala7wa,11545791,Arabizi,0,E5,44,12153352.0,False
+3ezbet el fala7wa,11545791,Arabizi,0,Fixed hybrid,0,357513.0,False
+3ezbet el fala7wa,11545791,Arabizi,0,Fixed four features,0,357512.0,False
+3ezbet el fala7wa,11545791,Arabizi,0,Improved fuzzy,21,357510.0,False
+3ezbet el fala7wa,11545791,Arabizi,0,Simple hybrid,0,357512.0,False
+3ezbet el fala7wa,11545791,Arabizi,0,Improved hybrid,0,357510.0,False
+عزبه العبادله,12014835,Arabic,0,Exact,0,,True
+عزبه العبادله,12014835,Arabic,0,Raw fuzzy,1,12014835.0,True
+عزبه العبادله,12014835,Arabic,0,Fuzzy,1,12014835.0,True
+عزبه العبادله,12014835,Arabic,0,TFIDF,1,12014835.0,True
+عزبه العبادله,12014835,Arabic,0,E5,1,12014835.0,True
+عزبه العبادله,12014835,Arabic,0,Fixed hybrid,1,12014835.0,True
+عزبه العبادله,12014835,Arabic,0,Fixed four features,1,12014835.0,True
+عزبه العبادله,12014835,Arabic,0,Improved fuzzy,1,12014835.0,True
+عزبه العبادله,12014835,Arabic,0,Simple hybrid,1,12014835.0,True
+عزبه العبادله,12014835,Arabic,0,Improved hybrid,1,12014835.0,True
+el zawya el 7amra,7915360,Arabizi,0,Exact,0,,True
+el zawya el 7amra,7915360,Arabizi,0,Raw fuzzy,6,7800058.0,True
+el zawya el 7amra,7915360,Arabizi,0,Fuzzy,8,359485.0,True
+el zawya el 7amra,7915360,Arabizi,0,TFIDF,67,359485.0,True
+el zawya el 7amra,7915360,Arabizi,0,E5,893,415051.0,True
+el zawya el 7amra,7915360,Arabizi,0,Fixed hybrid,12,359485.0,True
+el zawya el 7amra,7915360,Arabizi,0,Fixed four features,8,359485.0,True
+el zawya el 7amra,7915360,Arabizi,0,Improved fuzzy,6,359485.0,True
+el zawya el 7amra,7915360,Arabizi,0,Simple hybrid,10,359485.0,True
+el zawya el 7amra,7915360,Arabizi,0,Improved hybrid,6,359485.0,True
+ezbet el bankk,357534,Latin,0,Exact,0,,True
+ezbet el bankk,357534,Latin,0,Raw fuzzy,2,357522.0,True
+ezbet el bankk,357534,Latin,0,Fuzzy,1,357534.0,True
+ezbet el bankk,357534,Latin,0,TFIDF,1,357534.0,True
+ezbet el bankk,357534,Latin,0,E5,1,357534.0,True
+ezbet el bankk,357534,Latin,0,Fixed hybrid,1,357534.0,True
+ezbet el bankk,357534,Latin,0,Fixed four features,1,357534.0,True
+ezbet el bankk,357534,Latin,0,Improved fuzzy,1,357534.0,True
+ezbet el bankk,357534,Latin,0,Simple hybrid,1,357534.0,True
+ezbet el bankk,357534,Latin,0,Improved hybrid,1,357534.0,True
+3ezbet el dahr,10430268,Arabizi,0,Exact,0,,False
+3ezbet el dahr,10430268,Arabizi,0,Raw fuzzy,252,355381.0,False
+3ezbet el dahr,10430268,Arabizi,0,Fuzzy,643,355381.0,False
+3ezbet el dahr,10430268,Arabizi,0,TFIDF,1428,361859.0,False
+3ezbet el dahr,10430268,Arabizi,0,E5,2822,357519.0,False
+3ezbet el dahr,10430268,Arabizi,0,Fixed hybrid,0,355397.0,False
+3ezbet el dahr,10430268,Arabizi,0,Fixed four features,0,355397.0,False
+3ezbet el dahr,10430268,Arabizi,0,Improved fuzzy,651,355381.0,False
+3ezbet el dahr,10430268,Arabizi,0,Simple hybrid,0,355397.0,False
+3ezbet el dahr,10430268,Arabizi,0,Improved hybrid,0,355397.0,False
+عزبه النخله,9616682,Arabic,0,Exact,0,,True
+عزبه النخله,9616682,Arabic,0,Raw fuzzy,2,432900.0,True
+عزبه النخله,9616682,Arabic,0,Fuzzy,2,432900.0,True
+عزبه النخله,9616682,Arabic,0,TFIDF,4,432900.0,True
+عزبه النخله,9616682,Arabic,0,E5,1,9616682.0,True
+عزبه النخله,9616682,Arabic,0,Fixed hybrid,2,432900.0,True
+عزبه النخله,9616682,Arabic,0,Fixed four features,2,432900.0,True
+عزبه النخله,9616682,Arabic,0,Improved fuzzy,2,432900.0,True
+عزبه النخله,9616682,Arabic,0,Simple hybrid,2,432900.0,True
+عزبه النخله,9616682,Arabic,0,Improved hybrid,2,432900.0,True
+el balabeesh ba7ary,361448,Arabizi,0,Exact,0,,True
+el balabeesh ba7ary,361448,Arabizi,0,Raw fuzzy,1,361448.0,True
+el balabeesh ba7ary,361448,Arabizi,0,Fuzzy,1,361448.0,True
+el balabeesh ba7ary,361448,Arabizi,0,TFIDF,1,361448.0,True
+el balabeesh ba7ary,361448,Arabizi,0,E5,1,361448.0,True
+el balabeesh ba7ary,361448,Arabizi,0,Fixed hybrid,1,361448.0,True
+el balabeesh ba7ary,361448,Arabizi,0,Fixed four features,1,361448.0,True
+el balabeesh ba7ary,361448,Arabizi,0,Improved fuzzy,1,361448.0,True
+el balabeesh ba7ary,361448,Arabizi,0,Simple hybrid,1,361448.0,True
+el balabeesh ba7ary,361448,Arabizi,0,Improved hybrid,1,361448.0,True
+kafr el ghool,354684,Latin,0,Exact,0,,True
+kafr el ghool,354684,Latin,0,Raw fuzzy,1,354684.0,True
+kafr el ghool,354684,Latin,0,Fuzzy,1,354684.0,True
+kafr el ghool,354684,Latin,0,TFIDF,1,354684.0,True
+kafr el ghool,354684,Latin,0,E5,1,354684.0,True
+kafr el ghool,354684,Latin,0,Fixed hybrid,1,354684.0,True
+kafr el ghool,354684,Latin,0,Fixed four features,1,354684.0,True
+kafr el ghool,354684,Latin,0,Improved fuzzy,1,354684.0,True
+kafr el ghool,354684,Latin,0,Simple hybrid,1,354684.0,True
+kafr el ghool,354684,Latin,0,Improved hybrid,1,354684.0,True
+عزبة حسين el se3edy,419384,Mixed,0,Exact,0,,True
+عزبة حسين el se3edy,419384,Mixed,0,Raw fuzzy,80,416081.0,True
+عزبة حسين el se3edy,419384,Mixed,0,Fuzzy,80,416081.0,True
+عزبة حسين el se3edy,419384,Mixed,0,TFIDF,30,416081.0,True
+عزبة حسين el se3edy,419384,Mixed,0,E5,2,415038.0,True
+عزبة حسين el se3edy,419384,Mixed,0,Fixed hybrid,28,416081.0,True
+عزبة حسين el se3edy,419384,Mixed,0,Fixed four features,10,355889.0,True
+عزبة حسين el se3edy,419384,Mixed,0,Improved fuzzy,1,419384.0,True
+عزبة حسين el se3edy,419384,Mixed,0,Simple hybrid,28,416081.0,True
+عزبة حسين el se3edy,419384,Mixed,0,Improved hybrid,1,419384.0,True
+ezbet mohamed kholos,357196,Latin,0,Exact,0,,True
+ezbet mohamed kholos,357196,Latin,0,Raw fuzzy,3,419463.0,True
+ezbet mohamed kholos,357196,Latin,0,Fuzzy,2,357182.0,True
+ezbet mohamed kholos,357196,Latin,0,TFIDF,14,357182.0,True
+ezbet mohamed kholos,357196,Latin,0,E5,10,357182.0,True
+ezbet mohamed kholos,357196,Latin,0,Fixed hybrid,2,357182.0,True
+ezbet mohamed kholos,357196,Latin,0,Fixed four features,2,357182.0,True
+ezbet mohamed kholos,357196,Latin,0,Improved fuzzy,2,357182.0,True
+ezbet mohamed kholos,357196,Latin,0,Simple hybrid,2,357182.0,True
+ezbet mohamed kholos,357196,Latin,0,Improved hybrid,2,357182.0,True
+عزبه شوارد,354507,Arabic,0,Exact,0,,True
+عزبه شوارد,354507,Arabic,0,Raw fuzzy,1,354507.0,True
+عزبه شوارد,354507,Arabic,0,Fuzzy,1,354507.0,True
+عزبه شوارد,354507,Arabic,0,TFIDF,1,354507.0,True
+عزبه شوارد,354507,Arabic,0,E5,1,354507.0,True
+عزبه شوارد,354507,Arabic,0,Fixed hybrid,1,354507.0,True
+عزبه شوارد,354507,Arabic,0,Fixed four features,1,354507.0,True
+عزبه شوارد,354507,Arabic,0,Improved fuzzy,1,354507.0,True
+عزبه شوارد,354507,Arabic,0,Simple hybrid,1,354507.0,True
+عزبه شوارد,354507,Arabic,0,Improved hybrid,1,354507.0,True
+shory,348995,Latin,0,Exact,0,,True
+shory,348995,Latin,0,Raw fuzzy,394,349129.0,True
+shory,348995,Latin,0,Fuzzy,17,349129.0,True
+shory,348995,Latin,0,TFIDF,1040,356001.0,True
+shory,348995,Latin,0,E5,1,348995.0,True
+shory,348995,Latin,0,Fixed hybrid,22,356001.0,True
+shory,348995,Latin,0,Fixed four features,22,356001.0,True
+shory,348995,Latin,0,Improved fuzzy,18,349129.0,True
+shory,348995,Latin,0,Simple hybrid,6,356001.0,True
+shory,348995,Latin,0,Improved hybrid,18,349129.0,True
+ma3deya,353214,Arabizi,0,Exact,0,,True
+ma3deya,353214,Arabizi,0,Raw fuzzy,20,349727.0,True
+ma3deya,353214,Arabizi,0,Fuzzy,4,353085.0,True
+ma3deya,353214,Arabizi,0,TFIDF,149,361179.0,True
+ma3deya,353214,Arabizi,0,E5,86,353135.0,True
+ma3deya,353214,Arabizi,0,Fixed hybrid,8,361179.0,True
+ma3deya,353214,Arabizi,0,Fixed four features,1,353214.0,True
+ma3deya,353214,Arabizi,0,Improved fuzzy,1,353214.0,True
+ma3deya,353214,Arabizi,0,Simple hybrid,6,353085.0,True
+ma3deya,353214,Arabizi,0,Improved hybrid,1,353214.0,True
+menshat farouk,352452,Latin,0,Exact,0,,True
+menshat farouk,352452,Latin,0,Raw fuzzy,4,433800.0,True
+menshat farouk,352452,Latin,0,Fuzzy,1,352452.0,True
+menshat farouk,352452,Latin,0,TFIDF,1,352452.0,True
+menshat farouk,352452,Latin,0,E5,1,352452.0,True
+menshat farouk,352452,Latin,0,Fixed hybrid,1,352452.0,True
+menshat farouk,352452,Latin,0,Fixed four features,1,352452.0,True
+menshat farouk,352452,Latin,0,Improved fuzzy,1,352452.0,True
+menshat farouk,352452,Latin,0,Simple hybrid,1,352452.0,True
+menshat farouk,352452,Latin,0,Improved hybrid,1,352452.0,True
+اسكان el 7erafeyeen,8019232,Mixed,0,Exact,0,,True
+اسكان el 7erafeyeen,8019232,Mixed,0,Raw fuzzy,2,352217.0,True
+اسكان el 7erafeyeen,8019232,Mixed,0,Fuzzy,35,360152.0,True
+اسكان el 7erafeyeen,8019232,Mixed,0,TFIDF,3,8019216.0,True
+اسكان el 7erafeyeen,8019232,Mixed,0,E5,48,415051.0,True
+اسكان el 7erafeyeen,8019232,Mixed,0,Fixed hybrid,1,8019232.0,True
+اسكان el 7erafeyeen,8019232,Mixed,0,Fixed four features,1,8019232.0,True
+اسكان el 7erafeyeen,8019232,Mixed,0,Improved fuzzy,1,8019232.0,True
+اسكان el 7erafeyeen,8019232,Mixed,0,Simple hybrid,1,8019232.0,True
+اسكان el 7erafeyeen,8019232,Mixed,0,Improved hybrid,1,8019232.0,True
+3ezbet 3osman el domyaty,420565,Arabizi,0,Exact,0,,True
+3ezbet 3osman el domyaty,420565,Arabizi,0,Raw fuzzy,22,357176.0,True
+3ezbet 3osman el domyaty,420565,Arabizi,0,Fuzzy,60,357635.0,True
+3ezbet 3osman el domyaty,420565,Arabizi,0,TFIDF,447,358044.0,True
+3ezbet 3osman el domyaty,420565,Arabizi,0,E5,966,10194133.0,True
+3ezbet 3osman el domyaty,420565,Arabizi,0,Fixed hybrid,33,358044.0,True
+3ezbet 3osman el domyaty,420565,Arabizi,0,Fixed four features,27,357635.0,True
+3ezbet 3osman el domyaty,420565,Arabizi,0,Improved fuzzy,6,357635.0,True
+3ezbet 3osman el domyaty,420565,Arabizi,0,Simple hybrid,33,355303.0,True
+3ezbet 3osman el domyaty,420565,Arabizi,0,Improved hybrid,8,357635.0,True
+عزبه ستوته,8544110,Arabic,0,Exact,0,,True
+عزبه ستوته,8544110,Arabic,0,Raw fuzzy,1,8544110.0,True
+عزبه ستوته,8544110,Arabic,0,Fuzzy,1,8544110.0,True
+عزبه ستوته,8544110,Arabic,0,TFIDF,1,8544110.0,True
+عزبه ستوته,8544110,Arabic,0,E5,1,8544110.0,True
+عزبه ستوته,8544110,Arabic,0,Fixed hybrid,1,8544110.0,True
+عزبه ستوته,8544110,Arabic,0,Fixed four features,1,8544110.0,True
+عزبه ستوته,8544110,Arabic,0,Improved fuzzy,1,8544110.0,True
+عزبه ستوته,8544110,Arabic,0,Simple hybrid,1,8544110.0,True
+عزبه ستوته,8544110,Arabic,0,Improved hybrid,1,8544110.0,True
+el arba3een,419780,Arabizi,0,Exact,0,,True
+el arba3een,419780,Arabizi,0,Raw fuzzy,22,361403.0,True
+el arba3een,419780,Arabizi,0,Fuzzy,29,360501.0,True
+el arba3een,419780,Arabizi,0,TFIDF,3,361553.0,True
+el arba3een,419780,Arabizi,0,E5,86,433939.0,True
+el arba3een,419780,Arabizi,0,Fixed hybrid,3,361553.0,True
+el arba3een,419780,Arabizi,0,Fixed four features,3,361553.0,True
+el arba3een,419780,Arabizi,0,Improved fuzzy,4,361646.0,True
+el arba3een,419780,Arabizi,0,Simple hybrid,3,361553.0,True
+el arba3een,419780,Arabizi,0,Improved hybrid,4,361646.0,True
+عزبه الجوهرجي,416203,Arabic,0,Exact,0,,True
+عزبه الجوهرجي,416203,Arabic,0,Raw fuzzy,3,434848.0,True
+عزبه الجوهرجي,416203,Arabic,0,Fuzzy,1,416203.0,True
+عزبه الجوهرجي,416203,Arabic,0,TFIDF,1,416203.0,True
+عزبه الجوهرجي,416203,Arabic,0,E5,1,416203.0,True
+عزبه الجوهرجي,416203,Arabic,0,Fixed hybrid,1,416203.0,True
+عزبه الجوهرجي,416203,Arabic,0,Fixed four features,1,416203.0,True
+عزبه الجوهرجي,416203,Arabic,0,Improved fuzzy,1,416203.0,True
+عزبه الجوهرجي,416203,Arabic,0,Simple hybrid,1,416203.0,True
+عزبه الجوهرجي,416203,Arabic,0,Improved hybrid,1,416203.0,True
+النزله المستجده,360334,Arabic,0,Exact,0,,True
+النزله المستجده,360334,Arabic,0,Raw fuzzy,1,360334.0,True
+النزله المستجده,360334,Arabic,0,Fuzzy,1,360334.0,True
+النزله المستجده,360334,Arabic,0,TFIDF,1,360334.0,True
+النزله المستجده,360334,Arabic,0,E5,1,360334.0,True
+النزله المستجده,360334,Arabic,0,Fixed hybrid,1,360334.0,True
+النزله المستجده,360334,Arabic,0,Fixed four features,1,360334.0,True
+النزله المستجده,360334,Arabic,0,Improved fuzzy,1,360334.0,True
+النزله المستجده,360334,Arabic,0,Simple hybrid,1,360334.0,True
+النزله المستجده,360334,Arabic,0,Improved hybrid,1,360334.0,True
+3ezbet el sa3ayda el ba7areya,357412,Arabizi,0,Exact,0,,True
+3ezbet el sa3ayda el ba7areya,357412,Arabizi,0,Raw fuzzy,1,357412.0,True
+3ezbet el sa3ayda el ba7areya,357412,Arabizi,0,Fuzzy,1,357412.0,True
+3ezbet el sa3ayda el ba7areya,357412,Arabizi,0,TFIDF,1,357412.0,True
+3ezbet el sa3ayda el ba7areya,357412,Arabizi,0,E5,68,10194119.0,True
+3ezbet el sa3ayda el ba7areya,357412,Arabizi,0,Fixed hybrid,1,357412.0,True
+3ezbet el sa3ayda el ba7areya,357412,Arabizi,0,Fixed four features,1,357412.0,True
+3ezbet el sa3ayda el ba7areya,357412,Arabizi,0,Improved fuzzy,1,357412.0,True
+3ezbet el sa3ayda el ba7areya,357412,Arabizi,0,Simple hybrid,1,357412.0,True
+3ezbet el sa3ayda el ba7areya,357412,Arabizi,0,Improved hybrid,1,357412.0,True
+عزبة رقم 3,12155399,Arabic,0,Exact,0,,True
+عزبة رقم 3,12155399,Arabic,0,Raw fuzzy,63,7759278.0,True
+عزبة رقم 3,12155399,Arabic,0,Fuzzy,66,7759278.0,True
+عزبة رقم 3,12155399,Arabic,0,TFIDF,63,7759278.0,True
+عزبة رقم 3,12155399,Arabic,0,E5,1,12155399.0,True
+عزبة رقم 3,12155399,Arabic,0,Fixed hybrid,34,7759597.0,True
+عزبة رقم 3,12155399,Arabic,0,Fixed four features,34,7759597.0,True
+عزبة رقم 3,12155399,Arabic,0,Improved fuzzy,66,7759278.0,True
+عزبة رقم 3,12155399,Arabic,0,Simple hybrid,30,7759597.0,True
+عزبة رقم 3,12155399,Arabic,0,Improved hybrid,39,7759597.0,True
+nag3 el tood,351582,Arabizi,0,Exact,0,,True
+nag3 el tood,351582,Arabizi,0,Raw fuzzy,1,351582.0,True
+nag3 el tood,351582,Arabizi,0,Fuzzy,1,351582.0,True
+nag3 el tood,351582,Arabizi,0,TFIDF,1,351582.0,True
+nag3 el tood,351582,Arabizi,0,E5,1,351582.0,True
+nag3 el tood,351582,Arabizi,0,Fixed hybrid,1,351582.0,True
+nag3 el tood,351582,Arabizi,0,Fixed four features,1,351582.0,True
+nag3 el tood,351582,Arabizi,0,Improved fuzzy,1,351582.0,True
+nag3 el tood,351582,Arabizi,0,Simple hybrid,1,351582.0,True
+nag3 el tood,351582,Arabizi,0,Improved hybrid,1,351582.0,True
+el shobak el ghafara,360009,Latin,0,Exact,0,,True
+el shobak el ghafara,360009,Latin,0,Raw fuzzy,1,360009.0,True
+el shobak el ghafara,360009,Latin,0,Fuzzy,1,360009.0,True
+el shobak el ghafara,360009,Latin,0,TFIDF,1,360009.0,True
+el shobak el ghafara,360009,Latin,0,E5,1,360009.0,True
+el shobak el ghafara,360009,Latin,0,Fixed hybrid,1,360009.0,True
+el shobak el ghafara,360009,Latin,0,Fixed four features,1,360009.0,True
+el shobak el ghafara,360009,Latin,0,Improved fuzzy,1,360009.0,True
+el shobak el ghafara,360009,Latin,0,Simple hybrid,1,360009.0,True
+el shobak el ghafara,360009,Latin,0,Improved hybrid,1,360009.0,True
+manfaloot,352913,Latin,0,Exact,0,,True
+manfaloot,352913,Latin,0,Raw fuzzy,1,352913.0,True
+manfaloot,352913,Latin,0,Fuzzy,1,352913.0,True
+manfaloot,352913,Latin,0,TFIDF,1,352913.0,True
+manfaloot,352913,Latin,0,E5,1,352913.0,True
+manfaloot,352913,Latin,0,Fixed hybrid,1,352913.0,True
+manfaloot,352913,Latin,0,Fixed four features,1,352913.0,True
+manfaloot,352913,Latin,0,Improved fuzzy,1,352913.0,True
+manfaloot,352913,Latin,0,Simple hybrid,1,352913.0,True
+manfaloot,352913,Latin,0,Improved hybrid,1,352913.0,True
+ezbet el khodeiry,421048,Latin,0,Exact,0,,False
+ezbet el khodeiry,421048,Latin,0,Raw fuzzy,340,355125.0,False
+ezbet el khodeiry,421048,Latin,0,Fuzzy,371,355375.0,False
+ezbet el khodeiry,421048,Latin,0,TFIDF,1510,357460.0,False
+ezbet el khodeiry,421048,Latin,0,E5,383,357377.0,False
+ezbet el khodeiry,421048,Latin,0,Fixed hybrid,0,357460.0,False
+ezbet el khodeiry,421048,Latin,0,Fixed four features,0,357460.0,False
+ezbet el khodeiry,421048,Latin,0,Improved fuzzy,235,355375.0,False
+ezbet el khodeiry,421048,Latin,0,Simple hybrid,0,357460.0,False
+ezbet el khodeiry,421048,Latin,0,Improved hybrid,0,357460.0,False
+el faransaweya,434005,Latin,0,Exact,0,,True
+el faransaweya,434005,Latin,0,Raw fuzzy,1,434005.0,True
+el faransaweya,434005,Latin,0,Fuzzy,1,434005.0,True
+el faransaweya,434005,Latin,0,TFIDF,2,356972.0,True
+el faransaweya,434005,Latin,0,E5,39,356972.0,True
+el faransaweya,434005,Latin,0,Fixed hybrid,1,434005.0,True
+el faransaweya,434005,Latin,0,Fixed four features,1,434005.0,True
+el faransaweya,434005,Latin,0,Improved fuzzy,1,434005.0,True
+el faransaweya,434005,Latin,0,Simple hybrid,1,434005.0,True
+el faransaweya,434005,Latin,0,Improved hybrid,1,434005.0,True
+kafr el shara3na,354511,Arabizi,0,Exact,0,,True
+kafr el shara3na,354511,Arabizi,0,Raw fuzzy,2,354635.0,True
+kafr el shara3na,354511,Arabizi,0,Fuzzy,1,354511.0,True
+kafr el shara3na,354511,Arabizi,0,TFIDF,2,354512.0,True
+kafr el shara3na,354511,Arabizi,0,E5,1,354511.0,True
+kafr el shara3na,354511,Arabizi,0,Fixed hybrid,1,354511.0,True
+kafr el shara3na,354511,Arabizi,0,Fixed four features,1,354511.0,True
+kafr el shara3na,354511,Arabizi,0,Improved fuzzy,1,354511.0,True
+kafr el shara3na,354511,Arabizi,0,Simple hybrid,1,354511.0,True
+kafr el shara3na,354511,Arabizi,0,Improved hybrid,1,354511.0,True
+kom el raml ba7ary,353862,Arabizi,0,Exact,0,,True
+kom el raml ba7ary,353862,Arabizi,0,Raw fuzzy,1,353862.0,True
+kom el raml ba7ary,353862,Arabizi,0,Fuzzy,1,353862.0,True
+kom el raml ba7ary,353862,Arabizi,0,TFIDF,1,353862.0,True
+kom el raml ba7ary,353862,Arabizi,0,E5,1,353862.0,True
+kom el raml ba7ary,353862,Arabizi,0,Fixed hybrid,1,353862.0,True
+kom el raml ba7ary,353862,Arabizi,0,Fixed four features,1,353862.0,True
+kom el raml ba7ary,353862,Arabizi,0,Improved fuzzy,1,353862.0,True
+kom el raml ba7ary,353862,Arabizi,0,Simple hybrid,1,353862.0,True
+kom el raml ba7ary,353862,Arabizi,0,Improved hybrid,1,353862.0,True
+بشتيل el ma7atta,7927378,Mixed,0,Exact,0,,True
+بشتيل el ma7atta,7927378,Mixed,0,Raw fuzzy,39,351480.0,True
+بشتيل el ma7atta,7927378,Mixed,0,Fuzzy,110,351480.0,True
+بشتيل el ma7atta,7927378,Mixed,0,TFIDF,2,358996.0,True
+بشتيل el ma7atta,7927378,Mixed,0,E5,2,12153352.0,True
+بشتيل el ma7atta,7927378,Mixed,0,Fixed hybrid,2,358996.0,True
+بشتيل el ma7atta,7927378,Mixed,0,Fixed four features,1,7927378.0,True
+بشتيل el ma7atta,7927378,Mixed,0,Improved fuzzy,1,7927378.0,True
+بشتيل el ma7atta,7927378,Mixed,0,Simple hybrid,1,7927378.0,True
+بشتيل el ma7atta,7927378,Mixed,0,Improved hybrid,1,7927378.0,True
+عزبة اللحمم,349312,Arabic,0,Exact,0,,True
+عزبة اللحمم,349312,Arabic,0,Raw fuzzy,2,12000770.0,True
+عزبة اللحمم,349312,Arabic,0,Fuzzy,2,12000770.0,True
+عزبة اللحمم,349312,Arabic,0,TFIDF,2,12000770.0,True
+عزبة اللحمم,349312,Arabic,0,E5,21,12000770.0,True
+عزبة اللحمم,349312,Arabic,0,Fixed hybrid,2,12000770.0,True
+عزبة اللحمم,349312,Arabic,0,Fixed four features,2,12000770.0,True
+عزبة اللحمم,349312,Arabic,0,Improved fuzzy,2,12000770.0,True
+عزبة اللحمم,349312,Arabic,0,Simple hybrid,2,12000770.0,True
+عزبة اللحمم,349312,Arabic,0,Improved hybrid,2,12000770.0,True
+عزبة الدرمللي قرية 3,416273,Arabic,0,Exact,0,,True
+عزبة الدرمللي قرية 3,416273,Arabic,0,Raw fuzzy,1,416273.0,True
+عزبة الدرمللي قرية 3,416273,Arabic,0,Fuzzy,1,416273.0,True
+عزبة الدرمللي قرية 3,416273,Arabic,0,TFIDF,1,416273.0,True
+عزبة الدرمللي قرية 3,416273,Arabic,0,E5,1,416273.0,True
+عزبة الدرمللي قرية 3,416273,Arabic,0,Fixed hybrid,1,416273.0,True
+عزبة الدرمللي قرية 3,416273,Arabic,0,Fixed four features,1,416273.0,True
+عزبة الدرمللي قرية 3,416273,Arabic,0,Improved fuzzy,1,416273.0,True
+عزبة الدرمللي قرية 3,416273,Arabic,0,Simple hybrid,1,416273.0,True
+عزبة الدرمللي قرية 3,416273,Arabic,0,Improved hybrid,1,416273.0,True
+منيه المكرم,352346,Arabic,0,Exact,0,,True
+منيه المكرم,352346,Arabic,0,Raw fuzzy,1,352346.0,True
+منيه المكرم,352346,Arabic,0,Fuzzy,1,352346.0,True
+منيه المكرم,352346,Arabic,0,TFIDF,1,352346.0,True
+منيه المكرم,352346,Arabic,0,E5,1,352346.0,True
+منيه المكرم,352346,Arabic,0,Fixed hybrid,1,352346.0,True
+منيه المكرم,352346,Arabic,0,Fixed four features,1,352346.0,True
+منيه المكرم,352346,Arabic,0,Improved fuzzy,1,352346.0,True
+منيه المكرم,352346,Arabic,0,Simple hybrid,1,352346.0,True
+منيه المكرم,352346,Arabic,0,Improved hybrid,1,352346.0,True
+kafr zor2an,354001,Arabizi,0,Exact,0,,True
+kafr zor2an,354001,Arabizi,0,Raw fuzzy,1,354001.0,True
+kafr zor2an,354001,Arabizi,0,Fuzzy,1,354001.0,True
+kafr zor2an,354001,Arabizi,0,TFIDF,3,354005.0,True
+kafr zor2an,354001,Arabizi,0,E5,5,354005.0,True
+kafr zor2an,354001,Arabizi,0,Fixed hybrid,2,354005.0,True
+kafr zor2an,354001,Arabizi,0,Fixed four features,2,354005.0,True
+kafr zor2an,354001,Arabizi,0,Improved fuzzy,1,354001.0,True
+kafr zor2an,354001,Arabizi,0,Simple hybrid,2,354005.0,True
+kafr zor2an,354001,Arabizi,0,Improved hybrid,2,354005.0,True
+3ezbet 3obeid sarofeem,351071,Arabizi,0,Exact,0,,True
+3ezbet 3obeid sarofeem,351071,Arabizi,0,Raw fuzzy,1,351071.0,True
+3ezbet 3obeid sarofeem,351071,Arabizi,0,Fuzzy,1,351071.0,True
+3ezbet 3obeid sarofeem,351071,Arabizi,0,TFIDF,1,351071.0,True
+3ezbet 3obeid sarofeem,351071,Arabizi,0,E5,267,10194133.0,True
+3ezbet 3obeid sarofeem,351071,Arabizi,0,Fixed hybrid,1,351071.0,True
+3ezbet 3obeid sarofeem,351071,Arabizi,0,Fixed four features,1,351071.0,True
+3ezbet 3obeid sarofeem,351071,Arabizi,0,Improved fuzzy,1,351071.0,True
+3ezbet 3obeid sarofeem,351071,Arabizi,0,Simple hybrid,1,351071.0,True
+3ezbet 3obeid sarofeem,351071,Arabizi,0,Improved hybrid,1,351071.0,True
+el dabba,361868,Latin,0,Exact,1,361868.0,True
+el dabba,361868,Latin,0,Raw fuzzy,1,361868.0,True
+el dabba,361868,Latin,0,Fuzzy,1,361868.0,True
+el dabba,361868,Latin,0,TFIDF,1,361868.0,True
+el dabba,361868,Latin,0,E5,1,361868.0,True
+el dabba,361868,Latin,0,Fixed hybrid,1,361868.0,True
+el dabba,361868,Latin,0,Fixed four features,1,361868.0,True
+el dabba,361868,Latin,0,Improved fuzzy,1,361868.0,True
+el dabba,361868,Latin,0,Simple hybrid,1,361868.0,True
+el dabba,361868,Latin,0,Improved hybrid,1,361868.0,True
+ezbet rady,357150,Latin,0,Exact,0,,True
+ezbet rady,357150,Latin,0,Raw fuzzy,8,361835.0,True
+ezbet rady,357150,Latin,0,Fuzzy,1,357150.0,True
+ezbet rady,357150,Latin,0,TFIDF,1,357150.0,True
+ezbet rady,357150,Latin,0,E5,1,357150.0,True
+ezbet rady,357150,Latin,0,Fixed hybrid,1,357150.0,True
+ezbet rady,357150,Latin,0,Fixed four features,1,357150.0,True
+ezbet rady,357150,Latin,0,Improved fuzzy,1,357150.0,True
+ezbet rady,357150,Latin,0,Simple hybrid,1,357150.0,True
+ezbet rady,357150,Latin,0,Improved hybrid,1,357150.0,True
+emyy,360686,Latin,0,Exact,0,,True
+emyy,360686,Latin,0,Raw fuzzy,126,355536.0,True
+emyy,360686,Latin,0,Fuzzy,1,360686.0,True
+emyy,360686,Latin,0,TFIDF,1,360686.0,True
+emyy,360686,Latin,0,E5,1,360686.0,True
+emyy,360686,Latin,0,Fixed hybrid,1,360686.0,True
+emyy,360686,Latin,0,Fixed four features,1,360686.0,True
+emyy,360686,Latin,0,Improved fuzzy,1,360686.0,True
+emyy,360686,Latin,0,Simple hybrid,1,360686.0,True
+emyy,360686,Latin,0,Improved hybrid,1,360686.0,True
+el masane3,409405,Arabizi,0,Exact,0,,True
+el masane3,409405,Arabizi,0,Raw fuzzy,181,358784.0,True
+el masane3,409405,Arabizi,0,Fuzzy,1,409405.0,True
+el masane3,409405,Arabizi,0,TFIDF,1,409405.0,True
+el masane3,409405,Arabizi,0,E5,1,409405.0,True
+el masane3,409405,Arabizi,0,Fixed hybrid,1,409405.0,True
+el masane3,409405,Arabizi,0,Fixed four features,1,409405.0,True
+el masane3,409405,Arabizi,0,Improved fuzzy,1,409405.0,True
+el masane3,409405,Arabizi,0,Simple hybrid,1,409405.0,True
+el masane3,409405,Arabizi,0,Improved hybrid,1,409405.0,True
+عزبه كوم الشيخ سليمان,349217,Arabic,0,Exact,0,,True
+عزبه كوم الشيخ سليمان,349217,Arabic,0,Raw fuzzy,1,349217.0,True
+عزبه كوم الشيخ سليمان,349217,Arabic,0,Fuzzy,1,349217.0,True
+عزبه كوم الشيخ سليمان,349217,Arabic,0,TFIDF,1,349217.0,True
+عزبه كوم الشيخ سليمان,349217,Arabic,0,E5,1,349217.0,True
+عزبه كوم الشيخ سليمان,349217,Arabic,0,Fixed hybrid,1,349217.0,True
+عزبه كوم الشيخ سليمان,349217,Arabic,0,Fixed four features,1,349217.0,True
+عزبه كوم الشيخ سليمان,349217,Arabic,0,Improved fuzzy,1,349217.0,True
+عزبه كوم الشيخ سليمان,349217,Arabic,0,Simple hybrid,1,349217.0,True
+عزبه كوم الشيخ سليمان,349217,Arabic,0,Improved hybrid,1,349217.0,True
+sa2alta,349600,Arabizi,0,Exact,0,,True
+sa2alta,349600,Arabizi,0,Raw fuzzy,9,349608.0,True
+sa2alta,349600,Arabizi,0,Fuzzy,3,349521.0,True
+sa2alta,349600,Arabizi,0,TFIDF,22,9073431.0,True
+sa2alta,349600,Arabizi,0,E5,12,8019400.0,True
+sa2alta,349600,Arabizi,0,Fixed hybrid,8,9073431.0,True
+sa2alta,349600,Arabizi,0,Fixed four features,5,361541.0,True
+sa2alta,349600,Arabizi,0,Improved fuzzy,5,349608.0,True
+sa2alta,349600,Arabizi,0,Simple hybrid,1,349600.0,True
+sa2alta,349600,Arabizi,0,Improved hybrid,4,361541.0,True
+ezbet sanaa,357120,Latin,0,Exact,0,,True
+ezbet sanaa,357120,Latin,0,Raw fuzzy,1,357120.0,True
+ezbet sanaa,357120,Latin,0,Fuzzy,1,357120.0,True
+ezbet sanaa,357120,Latin,0,TFIDF,1,357120.0,True
+ezbet sanaa,357120,Latin,0,E5,1,357120.0,True
+ezbet sanaa,357120,Latin,0,Fixed hybrid,1,357120.0,True
+ezbet sanaa,357120,Latin,0,Fixed four features,1,357120.0,True
+ezbet sanaa,357120,Latin,0,Improved fuzzy,1,357120.0,True
+ezbet sanaa,357120,Latin,0,Simple hybrid,1,357120.0,True
+ezbet sanaa,357120,Latin,0,Improved hybrid,1,357120.0,True
+el deer el gharby,361837,Latin,0,Exact,0,,True
+el deer el gharby,361837,Latin,0,Raw fuzzy,1,361837.0,True
+el deer el gharby,361837,Latin,0,Fuzzy,1,361837.0,True
+el deer el gharby,361837,Latin,0,TFIDF,1,361837.0,True
+el deer el gharby,361837,Latin,0,E5,1,361837.0,True
+el deer el gharby,361837,Latin,0,Fixed hybrid,1,361837.0,True
+el deer el gharby,361837,Latin,0,Fixed four features,1,361837.0,True
+el deer el gharby,361837,Latin,0,Improved fuzzy,1,361837.0,True
+el deer el gharby,361837,Latin,0,Simple hybrid,1,361837.0,True
+el deer el gharby,361837,Latin,0,Improved hybrid,1,361837.0,True
+عزبة الاوقاف el gedida,416171,Mixed,0,Exact,0,,True
+عزبة الاوقاف el gedida,416171,Mixed,0,Raw fuzzy,25,419835.0,True
+عزبة الاوقاف el gedida,416171,Mixed,0,Fuzzy,20,416072.0,True
+عزبة الاوقاف el gedida,416171,Mixed,0,TFIDF,8,416072.0,True
+عزبة الاوقاف el gedida,416171,Mixed,0,E5,17,414919.0,True
+عزبة الاوقاف el gedida,416171,Mixed,0,Fixed hybrid,7,416072.0,True
+عزبة الاوقاف el gedida,416171,Mixed,0,Fixed four features,7,416072.0,True
+عزبة الاوقاف el gedida,416171,Mixed,0,Improved fuzzy,2,361481.0,True
+عزبة الاوقاف el gedida,416171,Mixed,0,Simple hybrid,7,416072.0,True
+عزبة الاوقاف el gedida,416171,Mixed,0,Improved hybrid,2,361481.0,True
+el 7ezaneya,361134,Arabizi,0,Exact,0,,True
+el 7ezaneya,361134,Arabizi,0,Raw fuzzy,1,361134.0,True
+el 7ezaneya,361134,Arabizi,0,Fuzzy,3,359486.0,True
+el 7ezaneya,361134,Arabizi,0,TFIDF,21,11205745.0,True
+el 7ezaneya,361134,Arabizi,0,E5,12,415051.0,True
+el 7ezaneya,361134,Arabizi,0,Fixed hybrid,1,361134.0,True
+el 7ezaneya,361134,Arabizi,0,Fixed four features,1,361134.0,True
+el 7ezaneya,361134,Arabizi,0,Improved fuzzy,1,361134.0,True
+el 7ezaneya,361134,Arabizi,0,Simple hybrid,1,361134.0,True
+el 7ezaneya,361134,Arabizi,0,Improved hybrid,1,361134.0,True
+merwaw,351823,Latin,0,Exact,0,,True
+merwaw,351823,Latin,0,Raw fuzzy,1,351823.0,True
+merwaw,351823,Latin,0,Fuzzy,1,351823.0,True
+merwaw,351823,Latin,0,TFIDF,1,351823.0,True
+merwaw,351823,Latin,0,E5,1,351823.0,True
+merwaw,351823,Latin,0,Fixed hybrid,1,351823.0,True
+merwaw,351823,Latin,0,Fixed four features,1,351823.0,True
+merwaw,351823,Latin,0,Improved fuzzy,1,351823.0,True
+merwaw,351823,Latin,0,Simple hybrid,1,351823.0,True
+merwaw,351823,Latin,0,Improved hybrid,1,351823.0,True
+بني شقيرر,359181,Arabic,0,Exact,0,,True
+بني شقيرر,359181,Arabic,0,Raw fuzzy,1,359181.0,True
+بني شقيرر,359181,Arabic,0,Fuzzy,1,359181.0,True
+بني شقيرر,359181,Arabic,0,TFIDF,1,359181.0,True
+بني شقيرر,359181,Arabic,0,E5,1,359181.0,True
+بني شقيرر,359181,Arabic,0,Fixed hybrid,1,359181.0,True
+بني شقيرر,359181,Arabic,0,Fixed four features,1,359181.0,True
+بني شقيرر,359181,Arabic,0,Improved fuzzy,1,359181.0,True
+بني شقيرر,359181,Arabic,0,Simple hybrid,1,359181.0,True
+بني شقيرر,359181,Arabic,0,Improved hybrid,1,359181.0,True
+3ezbet el esma3iliya ra2m 3,10430525,Latin,0,Exact,0,,True
+3ezbet el esma3iliya ra2m 3,10430525,Latin,0,Raw fuzzy,9,357467.0,True
+3ezbet el esma3iliya ra2m 3,10430525,Latin,0,Fuzzy,45,357467.0,True
+3ezbet el esma3iliya ra2m 3,10430525,Latin,0,TFIDF,339,355404.0,True
+3ezbet el esma3iliya ra2m 3,10430525,Latin,0,E5,8,11547619.0,True
+3ezbet el esma3iliya ra2m 3,10430525,Latin,0,Fixed hybrid,38,357468.0,True
+3ezbet el esma3iliya ra2m 3,10430525,Latin,0,Fixed four features,31,357468.0,True
+3ezbet el esma3iliya ra2m 3,10430525,Latin,0,Improved fuzzy,13,357467.0,True
+3ezbet el esma3iliya ra2m 3,10430525,Latin,0,Simple hybrid,11,357468.0,True
+3ezbet el esma3iliya ra2m 3,10430525,Latin,0,Improved hybrid,13,357468.0,True
+3ezbet sharar,8068361,Arabizi,0,Exact,0,,False
+3ezbet sharar,8068361,Arabizi,0,Raw fuzzy,28,357114.0,False
+3ezbet sharar,8068361,Arabizi,0,Fuzzy,42,357114.0,False
+3ezbet sharar,8068361,Arabizi,0,TFIDF,460,357114.0,False
+3ezbet sharar,8068361,Arabizi,0,E5,45,357114.0,False
+3ezbet sharar,8068361,Arabizi,0,Fixed hybrid,0,357114.0,False
+3ezbet sharar,8068361,Arabizi,0,Fixed four features,0,357114.0,False
+3ezbet sharar,8068361,Arabizi,0,Improved fuzzy,26,357114.0,False
+3ezbet sharar,8068361,Arabizi,0,Simple hybrid,0,357114.0,False
+3ezbet sharar,8068361,Arabizi,0,Improved hybrid,0,357114.0,False
+عزبه الجابوصي,433093,Arabic,0,Exact,0,,True
+عزبه الجابوصي,433093,Arabic,0,Raw fuzzy,1,433093.0,True
+عزبه الجابوصي,433093,Arabic,0,Fuzzy,1,433093.0,True
+عزبه الجابوصي,433093,Arabic,0,TFIDF,1,433093.0,True
+عزبه الجابوصي,433093,Arabic,0,E5,1,433093.0,True
+عزبه الجابوصي,433093,Arabic,0,Fixed hybrid,1,433093.0,True
+عزبه الجابوصي,433093,Arabic,0,Fixed four features,1,433093.0,True
+عزبه الجابوصي,433093,Arabic,0,Improved fuzzy,1,433093.0,True
+عزبه الجابوصي,433093,Arabic,0,Simple hybrid,1,433093.0,True
+عزبه الجابوصي,433093,Arabic,0,Improved hybrid,1,433093.0,True
+nazlet abo mogheizel,351241,Latin,0,Exact,0,,True
+nazlet abo mogheizel,351241,Latin,0,Raw fuzzy,1,351241.0,True
+nazlet abo mogheizel,351241,Latin,0,Fuzzy,1,351241.0,True
+nazlet abo mogheizel,351241,Latin,0,TFIDF,1,351241.0,True
+nazlet abo mogheizel,351241,Latin,0,E5,1,351241.0,True
+nazlet abo mogheizel,351241,Latin,0,Fixed hybrid,1,351241.0,True
+nazlet abo mogheizel,351241,Latin,0,Fixed four features,1,351241.0,True
+nazlet abo mogheizel,351241,Latin,0,Improved fuzzy,1,351241.0,True
+nazlet abo mogheizel,351241,Latin,0,Simple hybrid,1,351241.0,True
+nazlet abo mogheizel,351241,Latin,0,Improved hybrid,1,351241.0,True
+3ezbet 3esawy khedr,8560645,Arabizi,0,Exact,0,,True
+3ezbet 3esawy khedr,8560645,Arabizi,0,Raw fuzzy,2,419116.0,True
+3ezbet 3esawy khedr,8560645,Arabizi,0,Fuzzy,3,355375.0,True
+3ezbet 3esawy khedr,8560645,Arabizi,0,TFIDF,2,419116.0,True
+3ezbet 3esawy khedr,8560645,Arabizi,0,E5,18,12144840.0,True
+3ezbet 3esawy khedr,8560645,Arabizi,0,Fixed hybrid,2,419116.0,True
+3ezbet 3esawy khedr,8560645,Arabizi,0,Fixed four features,2,419116.0,True
+3ezbet 3esawy khedr,8560645,Arabizi,0,Improved fuzzy,3,355375.0,True
+3ezbet 3esawy khedr,8560645,Arabizi,0,Simple hybrid,2,419116.0,True
+3ezbet 3esawy khedr,8560645,Arabizi,0,Improved hybrid,2,419116.0,True
+el shorafaa,359945,Latin,0,Exact,0,,True
+el shorafaa,359945,Latin,0,Raw fuzzy,11,361536.0,True
+el shorafaa,359945,Latin,0,Fuzzy,1,359945.0,True
+el shorafaa,359945,Latin,0,TFIDF,11,354461.0,True
+el shorafaa,359945,Latin,0,E5,2,408934.0,True
+el shorafaa,359945,Latin,0,Fixed hybrid,3,354461.0,True
+el shorafaa,359945,Latin,0,Fixed four features,1,359945.0,True
+el shorafaa,359945,Latin,0,Improved fuzzy,1,359945.0,True
+el shorafaa,359945,Latin,0,Simple hybrid,1,359945.0,True
+el shorafaa,359945,Latin,0,Improved hybrid,1,359945.0,True
+geziret el masa3da,355106,Arabizi,0,Exact,0,,True
+geziret el masa3da,355106,Arabizi,0,Raw fuzzy,1,355106.0,True
+geziret el masa3da,355106,Arabizi,0,Fuzzy,1,355106.0,True
+geziret el masa3da,355106,Arabizi,0,TFIDF,1,355106.0,True
+geziret el masa3da,355106,Arabizi,0,E5,1,355106.0,True
+geziret el masa3da,355106,Arabizi,0,Fixed hybrid,1,355106.0,True
+geziret el masa3da,355106,Arabizi,0,Fixed four features,1,355106.0,True
+geziret el masa3da,355106,Arabizi,0,Improved fuzzy,1,355106.0,True
+geziret el masa3da,355106,Arabizi,0,Simple hybrid,1,355106.0,True
+geziret el masa3da,355106,Arabizi,0,Improved hybrid,1,355106.0,True
+عزبة youssef el taweel,421396,Mixed,0,Exact,0,,True
+عزبة youssef el taweel,421396,Mixed,0,Raw fuzzy,16,346216.0,True
+عزبة youssef el taweel,421396,Mixed,0,Fuzzy,6,346216.0,True
+عزبة youssef el taweel,421396,Mixed,0,TFIDF,144,357070.0,True
+عزبة youssef el taweel,421396,Mixed,0,E5,65,357633.0,True
+عزبة youssef el taweel,421396,Mixed,0,Fixed hybrid,23,346216.0,True
+عزبة youssef el taweel,421396,Mixed,0,Fixed four features,9,346216.0,True
+عزبة youssef el taweel,421396,Mixed,0,Improved fuzzy,2,346216.0,True
+عزبة youssef el taweel,421396,Mixed,0,Simple hybrid,11,346216.0,True
+عزبة youssef el taweel,421396,Mixed,0,Improved hybrid,2,346216.0,True
+منشيه غربال,352871,Arabic,0,Exact,0,,True
+منشيه غربال,352871,Arabic,0,Raw fuzzy,1,352871.0,True
+منشيه غربال,352871,Arabic,0,Fuzzy,1,352871.0,True
+منشيه غربال,352871,Arabic,0,TFIDF,1,352871.0,True
+منشيه غربال,352871,Arabic,0,E5,1,352871.0,True
+منشيه غربال,352871,Arabic,0,Fixed hybrid,1,352871.0,True
+منشيه غربال,352871,Arabic,0,Fixed four features,1,352871.0,True
+منشيه غربال,352871,Arabic,0,Improved fuzzy,1,352871.0,True
+منشيه غربال,352871,Arabic,0,Simple hybrid,1,352871.0,True
+منشيه غربال,352871,Arabic,0,Improved hybrid,1,352871.0,True
+nag3 el sa3ayda,434401,Arabizi,0,Exact,0,,False
+nag3 el sa3ayda,434401,Arabizi,0,Raw fuzzy,203,351454.0,False
+nag3 el sa3ayda,434401,Arabizi,0,Fuzzy,77,351442.0,False
+nag3 el sa3ayda,434401,Arabizi,0,TFIDF,143,354448.0,False
+nag3 el sa3ayda,434401,Arabizi,0,E5,2042,8361299.0,False
+nag3 el sa3ayda,434401,Arabizi,0,Fixed hybrid,0,354448.0,False
+nag3 el sa3ayda,434401,Arabizi,0,Fixed four features,0,351442.0,False
+nag3 el sa3ayda,434401,Arabizi,0,Improved fuzzy,27,351442.0,False
+nag3 el sa3ayda,434401,Arabizi,0,Simple hybrid,0,351442.0,False
+nag3 el sa3ayda,434401,Arabizi,0,Improved hybrid,0,351442.0,False
+el zahwyeen,359501,Latin,0,Exact,0,,True
+el zahwyeen,359501,Latin,0,Raw fuzzy,9,347568.0,True
+el zahwyeen,359501,Latin,0,Fuzzy,1,359501.0,True
+el zahwyeen,359501,Latin,0,TFIDF,1,359501.0,True
+el zahwyeen,359501,Latin,0,E5,1,359501.0,True
+el zahwyeen,359501,Latin,0,Fixed hybrid,1,359501.0,True
+el zahwyeen,359501,Latin,0,Fixed four features,1,359501.0,True
+el zahwyeen,359501,Latin,0,Improved fuzzy,1,359501.0,True
+el zahwyeen,359501,Latin,0,Simple hybrid,1,359501.0,True
+el zahwyeen,359501,Latin,0,Improved hybrid,1,359501.0,True
+قرية 3 7,8361001,Arabic,0,Exact,0,,True
+قرية 3 7,8361001,Arabic,0,Raw fuzzy,82,7763092.0,True
+قرية 3 7,8361001,Arabic,0,Fuzzy,14,8361059.0,True
+قرية 3 7,8361001,Arabic,0,TFIDF,5,10495990.0,True
+قرية 3 7,8361001,Arabic,0,E5,1,8361001.0,True
+قرية 3 7,8361001,Arabic,0,Fixed hybrid,6,8356453.0,True
+قرية 3 7,8361001,Arabic,0,Fixed four features,5,8356453.0,True
+قرية 3 7,8361001,Arabic,0,Improved fuzzy,1,8361001.0,True
+قرية 3 7,8361001,Arabic,0,Simple hybrid,2,8361291.0,True
+قرية 3 7,8361001,Arabic,0,Improved hybrid,1,8361001.0,True
+toshka shar2,347169,Arabizi,0,Exact,0,,True
+toshka shar2,347169,Arabizi,0,Raw fuzzy,1,347169.0,True
+toshka shar2,347169,Arabizi,0,Fuzzy,1,347169.0,True
+toshka shar2,347169,Arabizi,0,TFIDF,1,347169.0,True
+toshka shar2,347169,Arabizi,0,E5,1,347169.0,True
+toshka shar2,347169,Arabizi,0,Fixed hybrid,1,347169.0,True
+toshka shar2,347169,Arabizi,0,Fixed four features,1,347169.0,True
+toshka shar2,347169,Arabizi,0,Improved fuzzy,1,347169.0,True
+toshka shar2,347169,Arabizi,0,Simple hybrid,1,347169.0,True
+toshka shar2,347169,Arabizi,0,Improved hybrid,1,347169.0,True
+المصيلحه,360644,Arabic,0,Exact,0,,True
+المصيلحه,360644,Arabic,0,Raw fuzzy,1,360644.0,True
+المصيلحه,360644,Arabic,0,Fuzzy,1,360644.0,True
+المصيلحه,360644,Arabic,0,TFIDF,1,360644.0,True
+المصيلحه,360644,Arabic,0,E5,1,360644.0,True
+المصيلحه,360644,Arabic,0,Fixed hybrid,1,360644.0,True
+المصيلحه,360644,Arabic,0,Fixed four features,1,360644.0,True
+المصيلحه,360644,Arabic,0,Improved fuzzy,1,360644.0,True
+المصيلحه,360644,Arabic,0,Simple hybrid,1,360644.0,True
+المصيلحه,360644,Arabic,0,Improved hybrid,1,360644.0,True
+3ezbet el khalayla,12044085,Arabizi,0,Exact,0,,True
+3ezbet el khalayla,12044085,Arabizi,0,Raw fuzzy,8,351418.0,True
+3ezbet el khalayla,12044085,Arabizi,0,Fuzzy,40,355385.0,True
+3ezbet el khalayla,12044085,Arabizi,0,TFIDF,15,351418.0,True
+3ezbet el khalayla,12044085,Arabizi,0,E5,176,345957.0,True
+3ezbet el khalayla,12044085,Arabizi,0,Fixed hybrid,12,351418.0,True
+3ezbet el khalayla,12044085,Arabizi,0,Fixed four features,14,351418.0,True
+3ezbet el khalayla,12044085,Arabizi,0,Improved fuzzy,40,355385.0,True
+3ezbet el khalayla,12044085,Arabizi,0,Simple hybrid,16,357462.0,True
+3ezbet el khalayla,12044085,Arabizi,0,Improved hybrid,23,357501.0,True
+منشاة الاخوه,352429,Arabic,0,Exact,0,,True
+منشاة الاخوه,352429,Arabic,0,Raw fuzzy,2,10409739.0,True
+منشاة الاخوه,352429,Arabic,0,Fuzzy,1,352429.0,True
+منشاة الاخوه,352429,Arabic,0,TFIDF,1,352429.0,True
+منشاة الاخوه,352429,Arabic,0,E5,1,352429.0,True
+منشاة الاخوه,352429,Arabic,0,Fixed hybrid,1,352429.0,True
+منشاة الاخوه,352429,Arabic,0,Fixed four features,1,352429.0,True
+منشاة الاخوه,352429,Arabic,0,Improved fuzzy,1,352429.0,True
+منشاة الاخوه,352429,Arabic,0,Simple hybrid,1,352429.0,True
+منشاة الاخوه,352429,Arabic,0,Improved hybrid,1,352429.0,True
+عزبة العلا el shar2eya,12144826,Mixed,0,Exact,0,,True
+عزبة العلا el shar2eya,12144826,Mixed,0,Raw fuzzy,14,434119.0,True
+عزبة العلا el shar2eya,12144826,Mixed,0,Fuzzy,16,434119.0,True
+عزبة العلا el shar2eya,12144826,Mixed,0,TFIDF,2,434119.0,True
+عزبة العلا el shar2eya,12144826,Mixed,0,E5,46,357389.0,True
+عزبة العلا el shar2eya,12144826,Mixed,0,Fixed hybrid,2,434119.0,True
+عزبة العلا el shar2eya,12144826,Mixed,0,Fixed four features,1,12144826.0,True
+عزبة العلا el shar2eya,12144826,Mixed,0,Improved fuzzy,1,12144826.0,True
+عزبة العلا el shar2eya,12144826,Mixed,0,Simple hybrid,3,434119.0,True
+عزبة العلا el shar2eya,12144826,Mixed,0,Improved hybrid,1,12144826.0,True
+3ezbet basyouny,357587,Arabizi,0,Exact,0,,True
+3ezbet basyouny,357587,Arabizi,0,Raw fuzzy,2,8543583.0,True
+3ezbet basyouny,357587,Arabizi,0,Fuzzy,1,357587.0,True
+3ezbet basyouny,357587,Arabizi,0,TFIDF,7,359783.0,True
+3ezbet basyouny,357587,Arabizi,0,E5,3,12155399.0,True
+3ezbet basyouny,357587,Arabizi,0,Fixed hybrid,1,357587.0,True
+3ezbet basyouny,357587,Arabizi,0,Fixed four features,1,357587.0,True
+3ezbet basyouny,357587,Arabizi,0,Improved fuzzy,1,357587.0,True
+3ezbet basyouny,357587,Arabizi,0,Simple hybrid,1,357587.0,True
+3ezbet basyouny,357587,Arabizi,0,Improved hybrid,1,357587.0,True
+عزبه التمانيه,433548,Arabic,0,Exact,0,,True
+عزبه التمانيه,433548,Arabic,0,Raw fuzzy,5,8716293.0,True
+عزبه التمانيه,433548,Arabic,0,Fuzzy,5,8716293.0,True
+عزبه التمانيه,433548,Arabic,0,TFIDF,28,349312.0,True
+عزبه التمانيه,433548,Arabic,0,E5,4847,7779575.0,True
+عزبه التمانيه,433548,Arabic,0,Fixed hybrid,7,349312.0,True
+عزبه التمانيه,433548,Arabic,0,Fixed four features,5,349312.0,True
+عزبه التمانيه,433548,Arabic,0,Improved fuzzy,3,415739.0,True
+عزبه التمانيه,433548,Arabic,0,Simple hybrid,19,349312.0,True
+عزبه التمانيه,433548,Arabic,0,Improved hybrid,1,433548.0,True
+tahnesha,347635,Latin,0,Exact,0,,True
+tahnesha,347635,Latin,0,Raw fuzzy,1,347635.0,True
+tahnesha,347635,Latin,0,Fuzzy,2,347514.0,True
+tahnesha,347635,Latin,0,TFIDF,3,351321.0,True
+tahnesha,347635,Latin,0,E5,1,347635.0,True
+tahnesha,347635,Latin,0,Fixed hybrid,2,351321.0,True
+tahnesha,347635,Latin,0,Fixed four features,1,347635.0,True
+tahnesha,347635,Latin,0,Improved fuzzy,2,347514.0,True
+tahnesha,347635,Latin,0,Simple hybrid,1,347635.0,True
+tahnesha,347635,Latin,0,Improved hybrid,1,347635.0,True
+عزبة عبدالمقصود السبكي,433796,Arabic,0,Exact,0,,True
+عزبة عبدالمقصود السبكي,433796,Arabic,0,Raw fuzzy,1,433796.0,True
+عزبة عبدالمقصود السبكي,433796,Arabic,0,Fuzzy,1,433796.0,True
+عزبة عبدالمقصود السبكي,433796,Arabic,0,TFIDF,1,433796.0,True
+عزبة عبدالمقصود السبكي,433796,Arabic,0,E5,1,433796.0,True
+عزبة عبدالمقصود السبكي,433796,Arabic,0,Fixed hybrid,1,433796.0,True
+عزبة عبدالمقصود السبكي,433796,Arabic,0,Fixed four features,1,433796.0,True
+عزبة عبدالمقصود السبكي,433796,Arabic,0,Improved fuzzy,1,433796.0,True
+عزبة عبدالمقصود السبكي,433796,Arabic,0,Simple hybrid,1,433796.0,True
+عزبة عبدالمقصود السبكي,433796,Arabic,0,Improved hybrid,1,433796.0,True
+3ezbet daghash,10337155,Arabizi,0,Exact,0,,True
+3ezbet daghash,10337155,Arabizi,0,Raw fuzzy,58,12119892.0,True
+3ezbet daghash,10337155,Arabizi,0,Fuzzy,16,358024.0,True
+3ezbet daghash,10337155,Arabizi,0,TFIDF,1081,357567.0,True
+3ezbet daghash,10337155,Arabizi,0,E5,20,12155399.0,True
+3ezbet daghash,10337155,Arabizi,0,Fixed hybrid,43,358024.0,True
+3ezbet daghash,10337155,Arabizi,0,Fixed four features,35,358024.0,True
+3ezbet daghash,10337155,Arabizi,0,Improved fuzzy,7,358024.0,True
+3ezbet daghash,10337155,Arabizi,0,Simple hybrid,33,358024.0,True
+3ezbet daghash,10337155,Arabizi,0,Improved hybrid,10,358024.0,True
+شبرا ملگان,349054,Arabic,0,Exact,0,,True
+شبرا ملگان,349054,Arabic,0,Raw fuzzy,1,349054.0,True
+شبرا ملگان,349054,Arabic,0,Fuzzy,1,349054.0,True
+شبرا ملگان,349054,Arabic,0,TFIDF,2,349053.0,True
+شبرا ملگان,349054,Arabic,0,E5,2,349053.0,True
+شبرا ملگان,349054,Arabic,0,Fixed hybrid,2,349053.0,True
+شبرا ملگان,349054,Arabic,0,Fixed four features,1,349054.0,True
+شبرا ملگان,349054,Arabic,0,Improved fuzzy,1,349054.0,True
+شبرا ملگان,349054,Arabic,0,Simple hybrid,1,349054.0,True
+شبرا ملگان,349054,Arabic,0,Improved hybrid,1,349054.0,True
+sawalem abnoub,349555,Latin,0,Exact,0,,True
+sawalem abnoub,349555,Latin,0,Raw fuzzy,1,349555.0,True
+sawalem abnoub,349555,Latin,0,Fuzzy,1,349555.0,True
+sawalem abnoub,349555,Latin,0,TFIDF,2,359834.0,True
+sawalem abnoub,349555,Latin,0,E5,1,349555.0,True
+sawalem abnoub,349555,Latin,0,Fixed hybrid,1,349555.0,True
+sawalem abnoub,349555,Latin,0,Fixed four features,1,349555.0,True
+sawalem abnoub,349555,Latin,0,Improved fuzzy,1,349555.0,True
+sawalem abnoub,349555,Latin,0,Simple hybrid,1,349555.0,True
+sawalem abnoub,349555,Latin,0,Improved hybrid,1,349555.0,True
+zahraa madinet nasr,8018621,Latin,0,Exact,0,,True
+zahraa madinet nasr,8018621,Latin,0,Raw fuzzy,1,8018621.0,True
+zahraa madinet nasr,8018621,Latin,0,Fuzzy,1,8018621.0,True
+zahraa madinet nasr,8018621,Latin,0,TFIDF,2,353225.0,True
+zahraa madinet nasr,8018621,Latin,0,E5,1,8018621.0,True
+zahraa madinet nasr,8018621,Latin,0,Fixed hybrid,1,8018621.0,True
+zahraa madinet nasr,8018621,Latin,0,Fixed four features,1,8018621.0,True
+zahraa madinet nasr,8018621,Latin,0,Improved fuzzy,1,8018621.0,True
+zahraa madinet nasr,8018621,Latin,0,Simple hybrid,1,8018621.0,True
+zahraa madinet nasr,8018621,Latin,0,Improved hybrid,1,8018621.0,True
+عزبة nagib ma7fouz,7779474,Mixed,0,Exact,0,,True
+عزبة nagib ma7fouz,7779474,Mixed,0,Raw fuzzy,2,433978.0,True
+عزبة nagib ma7fouz,7779474,Mixed,0,Fuzzy,1,7779474.0,True
+عزبة nagib ma7fouz,7779474,Mixed,0,TFIDF,4,352138.0,True
+عزبة nagib ma7fouz,7779474,Mixed,0,E5,87,357167.0,True
+عزبة nagib ma7fouz,7779474,Mixed,0,Fixed hybrid,1,7779474.0,True
+عزبة nagib ma7fouz,7779474,Mixed,0,Fixed four features,1,7779474.0,True
+عزبة nagib ma7fouz,7779474,Mixed,0,Improved fuzzy,1,7779474.0,True
+عزبة nagib ma7fouz,7779474,Mixed,0,Simple hybrid,1,7779474.0,True
+عزبة nagib ma7fouz,7779474,Mixed,0,Improved hybrid,1,7779474.0,True
+kafr el shobak,354506,Latin,0,Exact,1,354506.0,True
+kafr el shobak,354506,Latin,0,Raw fuzzy,1,354506.0,True
+kafr el shobak,354506,Latin,0,Fuzzy,1,354506.0,True
+kafr el shobak,354506,Latin,0,TFIDF,1,354506.0,True
+kafr el shobak,354506,Latin,0,E5,1,354506.0,True
+kafr el shobak,354506,Latin,0,Fixed hybrid,1,354506.0,True
+kafr el shobak,354506,Latin,0,Fixed four features,1,354506.0,True
+kafr el shobak,354506,Latin,0,Improved fuzzy,1,354506.0,True
+kafr el shobak,354506,Latin,0,Simple hybrid,1,354506.0,True
+kafr el shobak,354506,Latin,0,Improved hybrid,1,354506.0,True
+كفر عبد الملك منصورر,354867,Arabic,0,Exact,0,,True
+كفر عبد الملك منصورر,354867,Arabic,0,Raw fuzzy,1,354867.0,True
+كفر عبد الملك منصورر,354867,Arabic,0,Fuzzy,1,354867.0,True
+كفر عبد الملك منصورر,354867,Arabic,0,TFIDF,1,354867.0,True
+كفر عبد الملك منصورر,354867,Arabic,0,E5,1,354867.0,True
+كفر عبد الملك منصورر,354867,Arabic,0,Fixed hybrid,1,354867.0,True
+كفر عبد الملك منصورر,354867,Arabic,0,Fixed four features,1,354867.0,True
+كفر عبد الملك منصورر,354867,Arabic,0,Improved fuzzy,1,354867.0,True
+كفر عبد الملك منصورر,354867,Arabic,0,Simple hybrid,1,354867.0,True
+كفر عبد الملك منصورر,354867,Arabic,0,Improved hybrid,1,354867.0,True
+menyet shebeen,352327,Latin,0,Exact,0,,True
+menyet shebeen,352327,Latin,0,Raw fuzzy,4,433789.0,True
+menyet shebeen,352327,Latin,0,Fuzzy,1,352327.0,True
+menyet shebeen,352327,Latin,0,TFIDF,2,354085.0,True
+menyet shebeen,352327,Latin,0,E5,13,354085.0,True
+menyet shebeen,352327,Latin,0,Fixed hybrid,2,354085.0,True
+menyet shebeen,352327,Latin,0,Fixed four features,2,354085.0,True
+menyet shebeen,352327,Latin,0,Improved fuzzy,1,352327.0,True
+menyet shebeen,352327,Latin,0,Simple hybrid,2,354085.0,True
+menyet shebeen,352327,Latin,0,Improved hybrid,1,352327.0,True

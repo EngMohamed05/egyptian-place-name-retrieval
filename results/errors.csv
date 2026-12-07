@@ -1,0 +1,146 @@
+query,gold_id,type,fold,method,rank,predicted_id,candidate_hit,correct_name,predicted_name
+عزبة الشراء,421225,arabic_delete,1,Improved hybrid,2,433814.0,True,‘Izbat ash Shu‘arā’,‘Izbat ash Shurafā
+izbat al mawairs,419918,latin_swap,1,Improved hybrid,2,433165.0,True,‘Izbat al Mawāris,‘Izbat al Mawāsīr
+asan,359927,latin_delete,1,Improved hybrid,4,359787.0,True,Aşlān,Muḩāfaz̧at Aswān
+عزبه الجلاهمه,354632,arabic_variant,1,Improved hybrid,2,349312.0,True,‘Izbat al Jalāhimah,Shaṭṭ ‘Ezbet el-Laḥm
+عزبة كشوك,349427,arabic_delete,1,Improved hybrid,3,415884.0,True,‘Izbat Shakshūk,‘Izbat Kishk
+3zba z2zw2,8361451,arabizi,1,Improved hybrid,2,11545669.0,True,‘Izbat Zaqzūq,‘Izbat Za‘za‘
+عزبة z2zw2,8361451,mixed_script,1,Improved hybrid,2,11545669.0,True,‘Izbat Zaqzūq,‘Izbat Za‘za‘
+الشوت,359950,arabic_delete,1,Improved hybrid,3,360005.0,True,Ash Shimūt,Ash Shawkah
+العاومة,434146,arabic_swap,1,Improved hybrid,2,361584.0,True,Naj‘ Ruḩayyim,Al ‘Āmirah
+3zba alna2s,11545741,arabizi,1,Improved hybrid,5,419020.0,True,‘Izbat an Nāqiş,‘Izbat an Naḩḩās
+عزبة alna2s,11545741,mixed_script,1,Improved hybrid,3,419020.0,True,‘Izbat an Nāqiş,‘Izbat an Naḩḩās
+الصحبة,359810,arabic_swap,1,Improved hybrid,2,360037.0,True,Aş Şabḩah,Ash Shaghabah
+as sahah,359810,latin_delete,1,Improved hybrid,2,359895.0,True,Aş Şabḩah,Aş Şafā
+as sahbah,359810,latin_swap,1,Improved hybrid,2,359895.0,True,Aş Şabḩah,Aş Şafā
+عزبة السبخية,8068356,arabic_delete,1,Improved hybrid,2,359912.0,True,‘Izbat as Sabākhīyah,‘Izbat as Sabkhā
+عزبة السبايخة,8068356,arabic_swap,1,Improved hybrid,2,11547558.0,True,‘Izbat as Sabākhīyah,‘Izbat aş Şabāyiḩah
+الغنيميه,361280,arabic_variant,1,Improved hybrid,2,361282.0,True,Al Ghunaymīyah,Al Ghunaymī
+al manahr,433541,latin_swap,1,Improved hybrid,2,410366.0,True,Al Manḩar,Al-Manākh
+اللكابية,360882,arabic_swap,1,Improved hybrid,2,360116.0,True,Al Kilābīyah,Ar Rikābīyah
+عزبة الخير,10337205,arabic_delete,1,Improved hybrid,2,10430262.0,True,‘Izbat al Khuḑayr,‘Izbat al Khayrī
+عزبة الضخير,10337205,arabic_swap,1,Improved hybrid,2,10430262.0,True,‘Izbat al Khuḑayr,‘Izbat al Khayrī
+كفر العوضيه,354717,arabic_variant,1,Improved hybrid,2,8139176.0,True,Kafr al ‘Awaḑīyah,Kafr al ‘Awaḑī
+مشاط,352270,arabic_swap,1,Improved hybrid,2,352696.0,True,Mishţā,Mashāl
+mista,352270,latin_delete,1,Improved hybrid,2,357994.0,True,Mishţā,Arab Republic of Egypt
+iqllin,350797,latin_swap,1,Improved hybrid,2,350795.0,True,Qillīn,Markaz Qallīn
+izbat al hamamiash,12044091,latin_swap,1,Improved hybrid,2,8715937.0,True,‘Izbat al Ḩamāmişah,‘Izbat al Ḩamāmīyah
+al madar,360837,latin_delete,1,Improved hybrid,2,360836.0,True,Al Madmar,Al Madwār
+بري,359115,arabic_delete,1,Improved hybrid,3,358648.0,True,Barawī,Burayd
+ربوي,359115,arabic_swap,1,Improved hybrid,4,349596.0,True,Barawī,Sarabū
+الرطاوي,415601,arabic_swap,1,Improved hybrid,2,354526.0,True,Aţ Ţarāwī,Ar Rahāwī
+izbat ḥamād,10337298,latin_delete,1,Improved hybrid,4,8560821.0,True,‘Izbat Ḩammād,‘Izbat Ḩamad
+izbat ḥmamād,10337298,latin_swap,1,Improved hybrid,4,8560821.0,True,‘Izbat Ḩammād,‘Izbat Ḩamad
+بني غين,359255,arabic_swap,1,Improved hybrid,2,359254.0,True,Banī Ghanī,Banī Ghiryān
+izbat ṣliḥ farīd,8560488,latin_delete,1,Improved hybrid,2,8560560.0,True,‘Izbat Şāliḩ Farīd,‘Izbat Şāliḩ Farīd
+al2mana,360617,arabizi,2,Improved hybrid,8,419803.0,True,Al Qammānah,Al Maşna‘
+عزبة عدية,416075,arabic_swap,2,Improved hybrid,10,12000880.0,True,‘Izbat ‘Īdah,‘Izbat Ḑīyā’
+عزبه عيده,416075,arabic_variant,2,Improved hybrid,4,346001.0,True,‘Izbat ‘Īdah,Zubaydah
+izbat iadh,416075,latin_swap,2,Improved hybrid,2,7779472.0,True,‘Izbat ‘Īdah,‘Izbat ‘Ibādah
+el daaba,361871,latin_swap,2,Improved hybrid,2,361870.0,True,El Dabaa,Ad Dabāyibah
+الردجية,360146,arabic_swap,2,Improved hybrid,2,360147.0,True,Ar Rajdīyah,Ar Rajabīyah
+النفت,361338,arabic_swap,2,Improved hybrid,2,10371124.0,True,Al Fant,Markaz al Fatḩ
+alfānt,361338,latin_spacing,2,Improved hybrid,2,12155066.0,True,Al Fant,Al Fānit
+al kahma ishah,360932,latin_swap,2,Improved hybrid,2,360973.0,True,Al Khamā’ishah,Al Kamāyishah
+عزبة الصبنا,8067815,arabic_swap,2,Improved hybrid,3,356335.0,True,‘Izbat aş Şabbān,‘Izbat al Bannā
+naj sa di,351544,latin_swap,2,Improved hybrid,3,433988.0,True,Naj‘ Sa‘īd,Naj‘ Sa‘d
+عزبة الجعمي,8544130,arabic_swap,2,Improved hybrid,2,12014889.0,True,‘Izbat al ‘Ajamī,‘Izbat al Jamasī
+عزبه محموده,12043975,arabic_variant,2,Improved hybrid,2,415615.0,True,‘Izbat Maḩmūdah,‘Izbat Maḩmūd
+izbat mahmudha,12043975,latin_swap,2,Improved hybrid,2,415615.0,True,‘Izbat Maḩmūdah,‘Izbat Maḩmūd
+al mqadabah,360752,latin_swap,2,Improved hybrid,2,360633.0,True,Al Maqḑabah,Al Qaḑḑābah
+atbu,355646,latin_swap,2,Improved hybrid,2,352625.0,True,Abţū,Matbūl
+عزبة ابو عدي,8058760,arabic_swap,2,Improved hybrid,5,421343.0,True,‘Izbat Abū ‘Īd,‘Izbat Abū ‘Adawī
+ʿzbt alkwasm,418997,latin_variant,2,Improved hybrid,3,419189.0,True,‘Izbat al Qawāsim,‘Izbat al Kawm
+al2lawat,360623,arabizi,2,Improved hybrid,2,361238.0,True,Al Qalāwāt,Al Ḩalāwāt
+سالم,349749,arabic_swap,2,Improved hybrid,3,359867.0,True,Sallām,As Sallūm
+عزبة عنة,12043945,arabic_delete,2,Improved hybrid,5,12043997.0,True,‘Izbat Ra‘nah,‘Izbat Bannā
+al fjaum,361320,latin_swap,2,Improved hybrid,2,361323.0,True,Al Fayyum,Muḩāfaz̧at al Fayyūm
+boursaid,358617,latin_spacing,2,Improved hybrid,2,358619.0,True,Port Said,Port Said
+بدنف,359298,arabic_swap,2,Improved hybrid,2,358863.0,True,Banadf,Biddīn
+dکrns,358172,arabizi,3,Improved hybrid,2,358171.0,True,Dikirnis,Markaz Dikirnis
+3zba b2tr,432843,arabizi,3,Improved hybrid,2,8715654.0,True,‘Izbat Buqţur,‘Izbat Buţrus
+عزبة b2tr,432843,mixed_script,3,Improved hybrid,2,8715654.0,True,‘Izbat Buqţur,‘Izbat Buţrus
+البستية,425187,arabic_swap,3,Improved hybrid,2,361354.0,True,As Sabtīyah,Al Bustān
+sialh,349527,latin_swap,3,Improved hybrid,2,347863.0,True,Sīlah,Sīwah
+izbat hutabyah,419066,latin_swap,3,Improved hybrid,2,357308.0,True,‘Izbat Ḩuţaybah,‘Izbat Ḩutaytah
+الوادية,361009,arabic_delete,3,Improved hybrid,2,433940.0,True,Al Jawwādīyah,Al Wādī
+عميرط,360411,arabic_swap,3,Improved hybrid,5,358052.0,True,‘Amrīţ,Dumayrah
+amri,360411,latin_delete,3,Improved hybrid,2,361579.0,True,‘Amrīţ,Al ‘Āmirīyah
+الزاهر,359490,arabic_swap,3,Improved hybrid,4,7914365.0,True,Az Zārah,Az̧ Z̧āhir
+sakah,349808,latin_swap,3,Improved hybrid,2,349792.0,True,Sakhā,Salakah
+izbat mashah,11545578,latin_delete,3,Improved hybrid,3,7779535.0,True,‘Izbat Masīḩah,‘Izbat ‘Amāshah
+عزبة القيلعة,419844,arabic_swap,3,Improved hybrid,7,350819.0,True,‘Izbat al Qulay‘ah,‘Izbat al Qal‘ah
+3zba al2ly3a,419844,arabizi,3,Improved hybrid,4,433109.0,True,‘Izbat al Qulay‘ah,‘Izbat al ‘Allāyah
+عزبة al2ly3a,419844,mixed_script,3,Improved hybrid,4,361563.0,True,‘Izbat al Qulay‘ah,‘Izbat al ‘Aqlīyah
+3zba al2wy3a,353752,arabizi,3,Improved hybrid,2,11545787.0,True,‘Izbat al Khalīj,‘Izbat al ‘Alawīyah
+al wiali,7800041,latin_swap,3,Improved hybrid,3,7912262.0,True,Al Waili,Al Wāylī
+سنوهر,349639,arabic_swap,3,Improved hybrid,3,349627.0,True,Sanhūr,Sannūr
+snhr,349639,latin_delete,3,Improved hybrid,2,347919.0,True,Sanhūr,Sinhirah
+nshwr,349639,latin_swap,3,Improved hybrid,2,349373.0,True,Sanhūr,Shanshūr
+عزبة لشتوت,12014830,arabic_swap,3,Improved hybrid,2,355411.0,True,‘Izbat Shaltūt,‘Izbat ash Shuţūţ
+la gabbari,12534421,latin_swap,3,Improved hybrid,2,360636.0,True,Al Gabbari,Al Qabbārī
+3zba m7mwd zky,8139036,arabizi,3,Improved hybrid,2,420009.0,True,‘Izbat Maḩmūd Dhakī,‘Izbat Muḩammad Zakī
+عزبة m7mwd zky,8139036,mixed_script,3,Improved hybrid,2,420009.0,True,‘Izbat Maḩmūd Dhakī,‘Izbat Muḩammad Zakī
+al hibhs,357884,latin_swap,3,Improved hybrid,2,361158.0,True,Al Ḩibsh,Al Ḩībah
+عزبة جبا الله,10337189,arabic_swap,3,Improved hybrid,2,416349.0,True,‘Izbat Jāb Allāh,‘Izbat Jād Allāh
+عزبة الهاوشة,421282,arabic_swap,3,Improved hybrid,2,361172.0,True,‘Izbat Abo shaeshaa,Izbat al Ḩawāwishah
+el dîer,357926,latin_swap,3,Improved hybrid,4,361812.0,True,El-Deîr,Duwayr ‘Āyid
+فنرة,351003,arabic_swap,3,Improved hybrid,2,350905.0,True,Nafrah,Nuşrah
+izbat al jawabi,355140,latin_delete,3,Improved hybrid,3,416351.0,True,‘Izbat al Jawābīş,‘Izbat al Jawābir
+izbat al jawabsi,355140,latin_swap,3,Improved hybrid,3,416351.0,True,‘Izbat al Jawābīş,‘Izbat al Jawābir
+عزبة ارفت,8068420,arabic_swap,3,Improved hybrid,2,8069327.0,True,‘Izbat Ra‘fat,‘Izbat ‘Ārif
+الصوه,359799,arabic_variant,3,Improved hybrid,2,359835.0,True,Aş Şuwwah,‘Izbat aş Şawāliḩ
+2ha,350831,arabizi,3,Improved hybrid,2,356331.0,True,Qahā,Halā
+qaah,350831,latin_swap,3,Improved hybrid,10,350762.0,True,Qahā,Qārah
+kaha,350831,latin_variant,3,Improved hybrid,4,360630.0,True,Qahā,Cairo
+2ra2s,350746,arabizi,3,Improved hybrid,5,350450.0,True,Qarāqiş,Qūraş
+izbat raaqm asharah,11547629,latin_swap,3,Improved hybrid,3,10337320.0,True,‘Izbat Raqam ‘Asharah,‘Izbat Raqm ‘Asharah
+ايرمون,360087,arabic_swap,3,Improved hybrid,2,360118.0,True,Aryamūn,Ar Rayramūn
+ارشد,10430290,arabic_swap,4,Improved hybrid,4,420687.0,True,Rāshid,‘Izbat Aḩmad ‘Alī
+سنوها,347912,arabic_swap,4,Improved hybrid,4,347794.0,True,Sinnahwā,Muḩāfaz̧at Sūhāj
+عزبة العباد,12043950,arabic_swap,4,Improved hybrid,7,416222.0,True,‘Izbat al ‘Ābid,‘Izbat al ‘Abd
+عزبة محمود صلاح,8068970,arabic_swap,4,Improved hybrid,2,416198.0,True,‘Izbat Maḩmūd Şāliḩ,‘Izbat Muḩammad Şalāḩ
+عزبه الزعفرانه,8068266,arabic_variant,4,Improved hybrid,2,419948.0,True,‘Izbat az Za‘farānah,‘Izbat az Za‘farān
+izbat az za faraanh,8068266,latin_swap,4,Improved hybrid,2,419948.0,True,‘Izbat az Za‘farānah,‘Izbat az Za‘farān
+ابو 2r2as,362277,mixed_script,4,Improved hybrid,2,362239.0,True,Abū Qurqāş,Abū Rawwāsh
+el bayad,357530,latin_variant,4,Improved hybrid,2,361392.0,True,Al Bayāḑ,Al Bayāḑī wa al Qaryah
+عزبة مردا,8139095,arabic_swap,4,Improved hybrid,2,10337160.0,True,‘Izbat Murād,‘Izbat Riḑā
+3zba 2lyn,419804,arabizi,4,Improved hybrid,2,357255.0,True,‘Izbat Qallīn,‘Izbat Layyin
+عزبة 2lyn,419804,mixed_script,4,Improved hybrid,2,357255.0,True,‘Izbat Qallīn,‘Izbat Layyin
+البرة,433912,arabic_delete,4,Improved hybrid,3,361417.0,True,Al Başrah,Al Birbā
+ادف,355639,arabic_delete,4,Improved hybrid,3,355633.0,True,Idfā,Markaz Idfū
+دافا,355639,arabic_swap,4,Improved hybrid,2,358513.0,True,Idfā,Dafash
+idaf,355639,latin_swap,4,Improved hybrid,4,351047.0,True,Idfā,Nīdah
+العزه,433926,arabic_variant,4,Improved hybrid,2,360997.0,True,Al ‘Izzah,Muḩāfaz̧at al Jīzah
+الماسعدة,360646,arabic_swap,4,Improved hybrid,2,351000.0,True,Al Musā‘adah,Al Mas‘adah
+عزبه عبده البابلي,8560597,arabic_variant,4,Improved hybrid,2,419088.0,True,‘Izbat ‘Abduh al Bābilī,‘Izbat ‘Abduh al Bābilī
+صرواة,349586,arabic_swap,4,Improved hybrid,2,349585.0,True,Şarāwah,Şirwah
+şaārwah,349586,latin_swap,4,Improved hybrid,2,349585.0,True,Şarāwah,Şirwah
+الضخرة,355375,arabic_swap,4,Improved hybrid,4,359883.0,True,Al Khaḑrah,Aş Şakhrah
+3zba alb2ly,420702,arabizi,4,Improved hybrid,2,420698.0,True,‘Izbat al Baqlī,‘Izbat al Batalī
+buk,358659,latin_variant,4,Improved hybrid,4,362955.0,True,Būq,Abtūk
+ash sharaqyah,360018,latin_swap,4,Improved hybrid,2,360016.0,True,‘Izbat ash Sharqāwīyah,Muḩāfaz̧at ash Sharqīyah
+بلوين,352404,arabic_swap,5,Improved hybrid,2,353275.0,True,Būlīn,Lūqīn
+عزبة m2ld,12000856,mixed_script,5,Improved hybrid,2,415653.0,True,‘Izbat Maqlad,‘Izbat Mus‘ad
+بلتا,358817,arabic_delete,5,Improved hybrid,2,358815.0,True,Biltāj,Biltān
+izbat saimhah,10337242,latin_swap,5,Improved hybrid,2,421063.0,True,‘Izbat Samīḩah,‘Izbat Samāḩah
+al basi,361643,latin_swap,5,Improved hybrid,2,415607.0,True,Al ‘Absī,Al ‘Abbāsī
+عزبة هشدي,419559,arabic_swap,5,Improved hybrid,6,420497.0,True,‘Izbat Shuhdī,‘Izbat Shadīd
+3zba abw gyd,416322,arabizi,5,Improved hybrid,10,8058760.0,True,‘Izbat Abū Jayyid,‘Izbat Abū ‘Īd
+عزبة abw gyd,416322,mixed_script,5,Improved hybrid,6,8058760.0,True,‘Izbat Abū Jayyid,‘Izbat Abū ‘Īd
+عزبة الهواينة,433770,arabic_swap,5,Improved hybrid,2,9643164.0,True,‘Izbat al Hawānīyah,‘Izbat al Hawāyisah
+izbat al ḥaṣwha,11545795,latin_swap,5,Improved hybrid,2,11545765.0,True,‘Izbat al Ḩaşwah,‘Izbat al Ḩaşwah
+izbat at tir,9113420,latin_delete,5,Improved hybrid,2,433187.0,True,‘Izbat at Tīrū,‘Izbat at Tira‘
+ميت القرصي,352216,arabic_swap,5,Improved hybrid,2,352215.0,True,Mīt al Qaşrī,Mīt al Qurashī
+izbat al waburt,355364,latin_delete,5,Improved hybrid,3,421207.0,True,‘Izbat al Wābūrāt,‘Izbat al Wābūr
+ash shaghaniabh,360036,latin_swap,5,Improved hybrid,2,357765.0,True,Ash Shaghānibah,Ash Shaghānīyah
+كفر مسعاد,354160,arabic_swap,5,Improved hybrid,2,354188.0,True,Kafr Musā‘id,Kafr Mas‘ūd
+izbat al ghmariyah,416207,latin_swap,5,Improved hybrid,2,8543562.0,True,‘Izbat al Ghamrīyah,‘Izbat al Mārīyah
+عزبة العسكارة,11545790,arabic_swap,5,Improved hybrid,3,12010146.0,True,‘Izbat al ‘Asākrah,‘Izbat al ‘Aşşārah
+atta,350612,latin_delete,5,Improved hybrid,2,359720.0,True,Qattah,‘Aţţāf
+izbat shaban,357135,latin_swap,5,Improved hybrid,3,420727.0,True,‘Izbat Saḩbān,‘Izbat Sha‘bān
+ملاطةي,352995,arabic_swap,5,Improved hybrid,3,352626.0,True,Malāţyah,Markaz Maţāy
+عزبة سكنية,8361450,arabic_swap,5,Improved hybrid,2,420752.0,True,‘Izbat Sakīnah,‘Izbat Sanīyah
+عزبة المارغي,349252,arabic_swap,5,Improved hybrid,2,8138514.0,True,‘Izbat al Marāghī,‘Izbat al Mirghanī
+العباسه,361649,arabic_variant,5,Improved hybrid,2,415607.0,True,Al ‘Abbāsah,Al ‘Abbāsī
+عزبة ابو العاميم,419867,arabic_swap,5,Improved hybrid,2,416326.0,True,‘Izbat Abū al ‘Amāyim,‘Izbat Abū al ‘Azāyim
